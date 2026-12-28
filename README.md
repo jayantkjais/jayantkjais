@@ -20,6 +20,43 @@ The tools are MIT-licensed and ship with examples you can run locally. Here are 
 | CSV Intake Check | [Latest release](https://github.com/jayantkjais/csv-intake-check/releases/latest) | [GitHub Actions](https://github.com/jayantkjais/csv-intake-check/actions/workflows/tests.yml) |
 | Pages Redirect Check | [Latest release](https://github.com/jayantkjais/pages-redirect-check/releases/latest) | [GitHub Actions](https://github.com/jayantkjais/pages-redirect-check/actions/workflows/tests.yml) |
 
+## Run the examples
+
+<details>
+<summary>See a CSV import fail on a duplicate record</summary>
+
+Run this from the CSV Intake Check checkout.
+
+```sh
+python3 csv_intake_check.py examples/inventory-duplicate.csv --key item --key batch
+```
+
+```text
+line 4: duplicate_key: Key duplicates record starting on line 2.
+```
+
+[Open the sample CSV](https://github.com/jayantkjais/csv-intake-check/blob/main/examples/inventory-duplicate.csv)
+
+</details>
+
+<details>
+<summary>See which Cloudflare Pages rule matches an old URL</summary>
+
+Run this from the Pages Redirect Check checkout.
+
+```sh
+node bin/pages-redirect-check.js --path /old-news/2024/sports-day examples/_redirects
+```
+
+```text
+3 rules (2 static, 1 dynamic); 0 errors, 0 warnings
+Path "/old-news/2024/sports-day": line 4, 301 redirect to "/news/2024/sports-day".
+```
+
+[Open the sample redirect rules](https://github.com/jayantkjais/pages-redirect-check/blob/main/examples/_redirects)
+
+</details>
+
 ## Live projects
 
 - **Contact Form Checklist** walks through testing phone, email, and WhatsApp links, then confirming a test submission arrives in the right inbox. [Live checklist](https://jayantkjais.github.io/contact-form-checklist/) · [Source code](https://github.com/jayantkjais/contact-form-checklist)
