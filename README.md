@@ -1,6 +1,10 @@
 # Jayant Jaiswal
 
-I build small Python and JavaScript tools that catch problems before a website launch or data import. I also contribute fixes to command-line tools, editor plugins, and OpenAPI tooling.
+I build Python and JavaScript tools that catch problems before a data import or website launch. I also contribute fixes to command-line tools, editor plugins, and OpenAPI libraries.
+
+[![Real command-line output showing a duplicate inventory row and a matching Cloudflare Pages redirect rule](assets/profile-preview.png)](assets/profile-demo.gif)
+
+[Watch the terminal demo](assets/profile-demo.gif) · [Try the CSV inventory example](https://github.com/jayantkjais/csv-intake-check#try-it-with-an-inventory-export) · [Open the Contact Form Checklist](https://jayantkjais.github.io/contact-form-checklist/)
 
 ## Open-source tools
 
@@ -9,16 +13,25 @@ I build small Python and JavaScript tools that catch problems before a website l
 - [Pages Redirect Check](https://github.com/jayantkjais/pages-redirect-check) validates Cloudflare Pages `_redirects` files and previews which rule matches a path.
 <!-- oss-tools:end -->
 
+The tools are MIT-licensed and ship with examples you can run locally. Here are the release and test links for the two tools shown above.
+
+| Project | Release | Tests |
+| --- | --- | --- |
+| CSV Intake Check | [Latest release](https://github.com/jayantkjais/csv-intake-check/releases/latest) | [GitHub Actions](https://github.com/jayantkjais/csv-intake-check/actions/workflows/tests.yml) |
+| Pages Redirect Check | [Latest release](https://github.com/jayantkjais/pages-redirect-check/releases/latest) | [GitHub Actions](https://github.com/jayantkjais/pages-redirect-check/actions/workflows/tests.yml) |
+
 ## Live projects
 
-- [Contact Form Checklist](https://jayantkjais.github.io/contact-form-checklist/) walks through a pre-launch contact check in the browser, from phone, email, and WhatsApp links to a test submission in the right inbox. [Source](https://github.com/jayantkjais/contact-form-checklist).
-- [Muse Codes](https://muse.jayantjaiswal.com/) is an independent guide to redeeming Meta Muse referral codes.
+- **Contact Form Checklist** walks through testing phone, email, and WhatsApp links, then confirming a test submission arrives in the right inbox. [Live checklist](https://jayantkjais.github.io/contact-form-checklist/) · [Source code](https://github.com/jayantkjais/contact-form-checklist)
+- **Muse Codes** is an independent guide to redeeming Meta Muse referral codes. [Live site](https://muse.jayantjaiswal.com/)
 
-## Selected merged contributions
+## Merged upstream
 
-- [tmuxinator](https://github.com/tmuxinator/tmuxinator/pull/1036) fixed Bash completion for projects stored in custom configuration paths.
-- [Vim Airline](https://github.com/vim-airline/vim-airline/pull/2780) refreshes the tabline when a file changes in an inactive split.
-- [VimTeX](https://github.com/lervag/vimtex/pull/3342) recognizes LaTeX commands with spaces before optional arguments.
-- [kin-openapi](https://github.com/getkin/kin-openapi/pull/1547) preserves local path references when converting OpenAPI 2 documents to OpenAPI 3.
+| Project | Change |
+| --- | --- |
+| tmuxinator | Fixed Bash completion for projects stored in custom configuration paths. [PR #1036](https://github.com/tmuxinator/tmuxinator/pull/1036) |
+| Vim Airline | Refreshed the tabline when a file changed in an inactive split. [PR #2780](https://github.com/vim-airline/vim-airline/pull/2780) |
+| VimTeX | Recognized LaTeX commands with spaces before optional arguments. [PR #3342](https://github.com/lervag/vimtex/pull/3342) |
+| kin-openapi | Preserved local path references when converting OpenAPI 2 documents to OpenAPI 3. [PR #1547](https://github.com/getkin/kin-openapi/pull/1547) |
 
-[Browse public pull requests merged upstream](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [GitHub achievement: Pull Shark ×2](https://github.com/jayantkjais?achievement=pull-shark&tab=achievements)
+[Browse my public upstream merges](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [GitHub achievement: Pull Shark ×2](https://github.com/jayantkjais?achievement=pull-shark&tab=achievements)
