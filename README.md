@@ -2,9 +2,9 @@
 
 I build Python and JavaScript tools that catch problems before a data import or website launch. I also contribute fixes to command-line tools, editor plugins, and OpenAPI libraries.
 
-[![Real command-line output showing a duplicate inventory row and a matching Cloudflare Pages redirect rule](assets/profile-preview.png)](assets/profile-demo.gif)
+![Editorial illustration of an inspection loupe, blue pencil, and ruled paper on a workbench](assets/workbench-cover.jpg)
 
-[Watch the terminal demo](assets/profile-demo.gif) · [Try the CSV inventory example](https://github.com/jayantkjais/csv-intake-check#try-it-with-an-inventory-export) · [Open the Contact Form Checklist](https://jayantkjais.github.io/contact-form-checklist/)
+[Try the CSV inventory example](https://github.com/jayantkjais/csv-intake-check#try-it-with-an-inventory-export) · [Preview a Cloudflare Pages redirect](https://github.com/jayantkjais/pages-redirect-check#preview-which-redirect-matches-a-path) · [Open the contact form checklist](https://jayantkjais.github.io/contact-form-checklist/)
 
 ## Open-source tools
 
