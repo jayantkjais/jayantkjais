@@ -7,8 +7,8 @@ I use Python and Node.js for CLI tools, HTML and CSS for static sites, GitHub Ac
 ## Projects
 
 <!-- oss-tools:start -->
-- [CSV Intake Check](https://github.com/jayantkjais/csv-intake-check) checks headers, blank fields, and duplicate keys before a CSV import.
-- [Pages Redirect Check](https://github.com/jayantkjais/pages-redirect-check) checks Cloudflare Pages redirect files before deployment.
+- [CSV Intake Check](https://github.com/jayantkjais/csv-intake-check) validates recurring CSV imports with reusable schemas for columns, field types, and duplicate keys.
+- [Pages Redirect Check](https://github.com/jayantkjais/pages-redirect-check) validates Cloudflare Pages `_redirects` files and previews which rule matches a path.
 <!-- oss-tools:end -->
 
 - [Contact Form Checklist](https://jayantkjais.github.io/contact-form-checklist/) walks through testing phone, email, and WhatsApp links and following a form submission to the right inbox. [Source](https://github.com/jayantkjais/contact-form-checklist)
