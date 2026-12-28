@@ -1,7 +1,20 @@
+# Jayant Jaiswal
+
+I build small tools for checking websites before launch and preparing data for import. I also contribute bug fixes to editor plugins and command-line tools.
+
 ## Projects
 
-### Muse Codes
+<!-- oss-tools:start -->
+- [CSV Intake Check](https://github.com/jayantkjais/csv-intake-check) checks headers, blank fields, and duplicate keys before a CSV import.
+<!-- oss-tools:end -->
 
-An independent guide to Meta Muse referral codes. It shows where to redeem a code on the web or in the app, how to check your token balance, and what to try if the code doesn’t work.
+- [Contact Form Checklist](https://jayantkjais.github.io/contact-form-checklist/) walks through testing phone, email, and WhatsApp links and following a form submission to the right inbox. [Source](https://github.com/jayantkjais/contact-form-checklist)
+- [Muse Codes](https://muse.jayantjaiswal.com/) is an independent guide to finding and redeeming Meta Muse referral codes.
 
-[Visit Muse Codes](https://muse.jayantjaiswal.com/)
+## A few upstream fixes
+
+- [tmuxinator #1036](https://github.com/tmuxinator/tmuxinator/pull/1036) improved Bash project and command completion.
+- [vim-fern #558](https://github.com/lambdalisue/vim-fern/pull/558) kept floating windows out of file-opening window selection.
+- [nuget.nvim #23](https://github.com/alessandropietrobelli/nuget.nvim/pull/23) fixed how version lookup handles prerelease messages.
+
+[Browse my merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais)
