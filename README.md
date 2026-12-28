@@ -2,6 +2,8 @@
 
 I build small tools for checking websites before launch and preparing data for import. I also contribute bug fixes to editor plugins and command-line tools.
 
+I use Python and Node.js for CLI tools, HTML and CSS for static sites, GitHub Actions for tests, and Cloudflare Pages for deployment.
+
 ## Projects
 
 <!-- oss-tools:start -->
@@ -13,7 +15,7 @@ I build small tools for checking websites before launch and preparing data for i
 
 ## A few upstream fixes
 
-- [tmuxinator #1036](https://github.com/tmuxinator/tmuxinator/pull/1036) improved Bash project and command completion.
+- [tmuxinator #1036](https://github.com/tmuxinator/tmuxinator/pull/1036) fixed Bash completion for projects stored in custom config paths.
 - [vim-fern #558](https://github.com/lambdalisue/vim-fern/pull/558) kept floating windows out of file-opening window selection.
 - [nuget.nvim #23](https://github.com/alessandropietrobelli/nuget.nvim/pull/23) fixed how version lookup handles prerelease messages.
 
