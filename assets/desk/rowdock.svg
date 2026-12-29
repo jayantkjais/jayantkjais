@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="174" viewBox="0 0 410 174" role="img" aria-labelledby="title">
+  <title id="title">Rowdock. The combination of notebook and blue appears on lines two and four.</title>
+  <style>
+    text{font-family:'Helvetica Neue',Arial,sans-serif;fill:#251d43}
+    .base{fill:#f0ebff;stroke:#c8b9eb}
+    .lead{font-size:26px;letter-spacing:-1px;font-weight:700}
+    .caption{font-size:16px;letter-spacing:-.25px;fill:#514173}
+    .data{font:500 15px 'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+    .ink{stroke:#251d43}.shade{fill:#ded1ff}.trace{stroke:#7451ba}.label{fill:#573c9c}
+    @media(prefers-color-scheme:dark){
+      text{fill:#f4eeff}.caption{fill:#d1c4ec}.ink{stroke:#f4eeff}
+      .base{fill:#262235;stroke:#51436e}.shade{fill:#453468}.trace{stroke:#ba95ff}.label{fill:#d8c7ff}
+    }
+    @media(prefers-reduced-motion:no-preference){
+      .shade{animation:match .65s 1s ease-out backwards;transform-origin:46px 118px}
+      .repeat{animation-delay:1.33s}
+      .trace{animation:link .55s 1.88s ease-out backwards}
+      @keyframes match{from{opacity:.64}60%{transform:scaleX(1.025)}}
+      @keyframes link{from{opacity:.72}55%{transform:translateX(3px)}}
+    }
+  </style>
+  <rect class="base" x="2" y="2" width="406" height="170" rx="14"/>
+  <g transform="translate(23 17) scale(.4)">
+    <path fill="#66489c" d="M14 6h49l13 13v71H14Z"/><path fill="#b9a8ec" d="M63 6v14h13Z"/>
+    <path fill="#ffbe63" d="M10 29h63v12H10l-6-6ZM10 63h63v12H10l-6-6Z"/>
+    <path d="M38 29v12m19-12v12M38 63v12m19-12v12" stroke="#705122" stroke-width="2"/>
+    <path d="M78 35h10v34H78" fill="none" stroke="#e58b23" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <text class="lead" x="69" y="45">Rowdock</text>
+  <path class="ink" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M367 43l14-14m-13 0h13v13"/>
+  <text x="26" y="72" class="caption">Find duplicate rows in a CSV</text>
+  <rect class="shade" x="51" y="88" width="191" height="21" rx="3"/>
+  <rect class="shade repeat" x="51" y="134" width="191" height="21" rx="3"/>
+  <g class="data">
+    <text x="26" y="103" class="label">2<tspan x="26" dy="23">3</tspan><tspan x="26" dy="23">4</tspan></text>
+    <text x="61" y="103">notebook<tspan x="61" dy="23">notebook</tspan><tspan x="61" dy="23">notebook</tspan></text>
+    <text x="169" y="103">blue<tspan x="169" dy="23">green</tspan><tspan x="169" dy="23">blue</tspan></text>
+  </g>
+  <path class="trace" d="M248 98h10q5 0 5 5v12l6 6-6 6v12q0 5-5 5h-10" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="284" y="126" class="label" font-size="16" font-weight="650">Same key</text>
+</svg>

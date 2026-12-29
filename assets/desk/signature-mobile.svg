@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348 57" width="348" height="57" role="img" aria-labelledby="title">
+  <title id="title">Jayant Jaiswal. Open the interactive portfolio.</title>
+  <style>
+    text{font:700 32px 'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-1.6px;fill:#181b21}
+    @media(prefers-color-scheme:dark){text{fill:#f1f4f8}}
+    @media(prefers-reduced-motion:no-preference){.swift{animation:rise 1s ease-in-out;transform-origin:28px 27px}}
+    @keyframes rise{40%{transform:translate(3px,-3px) rotate(-9deg)}}
+  </style>
+  <g class="swift">
+    <g transform="translate(0 11) scale(.68)">
+      <path fill="#fe5426" d="M1 4 25 13 48 1 37 16 60 13 48 21 43 29 26 37 6 52 15 32 2 41 12 22Z"/>
+      <path fill="#a42d13" d="M1 4 25 13 37 16 12 22Z"/>
+      <path fill="#ff9962" d="M12 22 37 16 15 32 2 41Z"/>
+      <path fill="#bb2917" d="M15 32 37 16 26 37 6 52Z"/>
+      <path fill="#fff8f3" d="M42 19 48 18 44 21Z"/>
+    </g>
+  </g>
+  <text x="51" y="39">Jayant Jaiswal<tspan fill="#ef5625">.</tspan></text>
+  <circle cx="325" cy="29" r="19" fill="none" stroke="#8b949e"/>
+  <path d="M319 35l12-12m-11 0h11v11" stroke="#ef5625" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

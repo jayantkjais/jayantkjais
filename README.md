@@ -1,41 +1,58 @@
-<h1><a href="https://jayantkjais.github.io/"><img src="assets/flight.svg" width="52" height="42" align="absmiddle" alt="My portfolio"></a> Hi, I’m Jayant.</h1>
+<a href="https://jayantkjais.github.io/"><picture><source media="(max-width: 660px)" srcset="assets/desk/signature-mobile.svg"><img width="100%" alt="Jayant Jaiswal · Open my portfolio" src="assets/desk/signature.svg"></picture></a>
 
-I build Python and JavaScript tools to catch mistakes before a site goes live.
+[Can you still return an order on day 21?](https://jayantkjais.github.io/#static-copy-diff) I built Textwake to catch changes like a 30-day return window shrinking to 14.
 
-[Textwake](https://jayantkjais.github.io/#static-copy-diff) found three edits in this sample return policy. Here’s the first.
+### [Try my tools ↗](https://jayantkjais.github.io/#tools)
 
-```diff
-- within 30 days of delivery
-+ within 14 days of delivery
-```
+<p align="center">
+<!-- oss-tools:start -->
+<a href="https://jayantkjais.github.io/#static-copy-diff"><picture><source media="(max-width: 660px)" srcset="assets/desk/textwake-mobile.svg"><img alt="Textwake · Compare return policies" width="49%" src="assets/desk/textwake.svg"></picture></a>
+<a href="https://jayantkjais.github.io/#pages-redirect-check"><picture><source media="(max-width: 660px)" srcset="assets/desk/routefinch-mobile.svg"><img alt="Routefinch · Test a Cloudflare redirect" width="49%" src="assets/desk/routefinch.svg"></picture></a>
+<a href="https://jayantkjais.github.io/#csv-intake-check"><picture><source media="(max-width: 660px)" srcset="assets/desk/rowdock-mobile.svg"><img alt="Rowdock · Check a CSV for duplicates" width="49%" src="assets/desk/rowdock.svg"></picture></a>
+<a href="https://jayantkjais.github.io/#contact-form-checklist"><picture><source media="(max-width: 660px)" srcset="assets/desk/inbox-run-mobile.svg"><img alt="Inbox Run · Test contact form delivery" width="49%" src="assets/desk/inbox-run.svg"></picture></a>
+<!-- oss-tools:end -->
+</p>
+
+### Explore the code
+
+<p>
+<a href="https://github.com/jayantkjais/csv-intake-check/blob/main/csv_intake_check.py"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/python.svg">&#8288;&nbsp;Python</a> &nbsp; <a href="https://github.com/jayantkjais/pages-redirect-check/blob/main/src/check.js"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/javascript.svg">&#8288;&nbsp;JavaScript</a> &nbsp; <a href="https://github.com/getkin/kin-openapi/pull/1547/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/go.svg">&#8288;&nbsp;Go</a> &nbsp; <a href="https://github.com/MunifTanjim/nui.nvim/pull/423/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/lua.svg">&#8288;&nbsp;Lua</a> &nbsp; <a href="https://github.com/tmuxinator/tmuxinator/pull/1036/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/bash.svg">&#8288;&nbsp;Bash</a> &nbsp; <a href="https://github.com/dhruvasagar/vim-table-mode/pull/254/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/vim.svg">&#8288;&nbsp;Vim&nbsp;script</a>
+</p>
+
+### Selected patches
+
+[90 merged PRs in 89 projects](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [See&nbsp;examples&nbsp;↗](https://jayantkjais.github.io/#patches)
 
 <details>
-<summary>What else changed?</summary>
+<summary><strong>Vim Table Mode</strong> · How many cells are in <code>"York, PA, USA",24</code>?</summary>
 
-The minimum order for free return shipping went from **over $75** to **over $99**. Refunds now take **7 business days** instead of **5**.
+Two. I ran the same line through Vim 9.1 before and after the fix. The old command split the city after York.
 
-[Compare all three edits in Textwake](https://jayantkjais.github.io/#static-copy-diff) · [Read the two HTML files](https://github.com/jayantkjais/static-copy-diff/tree/main/examples/returns)
+```diff
+-| "York | PA, USA" | 24 |
++| "York, PA, USA" | 24 |
+```
+
+[Replay three examples](https://jayantkjais.github.io/#vim-table-mode) · [Read PR #254](https://github.com/dhruvasagar/vim-table-mode/pull/254)
 
 </details>
 
-## Try my tools
+<details>
+<summary><strong>Oh My Zsh</strong> · When does one filename become two?</summary>
 
-<!-- oss-tools:start -->
-<p><a href="https://github.com/jayantkjais/pages-redirect-check"><img src="docs/icons/pages-redirect-check.svg" width="24" height="24" align="absmiddle" alt=""> <strong>Routefinch</strong></a>&nbsp; · &nbsp;Cloudflare redirects<br>Trace a URL through your Cloudflare Pages rules. <a href="https://jayantkjais.github.io/#pages-redirect-check">Test a path ↗</a></p>
-<p><a href="https://github.com/jayantkjais/csv-intake-check"><img src="docs/icons/csv-intake-check.svg" width="24" height="24" align="absmiddle" alt=""> <strong>Rowdock</strong></a>&nbsp; · &nbsp;CSV imports<br>Find duplicate records using two columns together. <a href="https://jayantkjais.github.io/#csv-intake-check">Check a CSV ↗</a></p>
-<p><a href="https://github.com/jayantkjais/static-copy-diff"><img src="docs/icons/static-copy-diff.svg" width="24" height="24" align="absmiddle" alt=""> <strong>Textwake</strong></a>&nbsp; · &nbsp;Website copy<br>Compare the words on two versions of an HTML page. <a href="https://jayantkjais.github.io/#static-copy-diff">Read a diff ↗</a></p>
-<p><a href="https://github.com/jayantkjais/contact-form-checklist"><img src="docs/icons/contact-form-checklist.svg" width="24" height="24" align="absmiddle" alt=""> <strong>Inbox Run</strong></a>&nbsp; · &nbsp;Form delivery<br>Follow a test message from a contact form to the inbox. <a href="https://jayantkjais.github.io/contact-form-checklist/">Try the checklist ↗</a></p>
-<!-- oss-tools:end -->
+With `SH_WORD_SPLIT` on, the Arch Linux plugin could turn `"one file"` into two arguments. Quoting `"$@"` keeps each filename intact. Zsh already did this with its default settings.
 
-## Selected patches
+[Compare the arguments](https://jayantkjais.github.io/#oh-my-zsh) · [Read PR #14398](https://github.com/ohmyzsh/ohmyzsh/pull/14398)
 
-**[Vim Table Mode · #254](https://github.com/dhruvasagar/vim-table-mode/pull/254)**<br>
-Quoted CSV fields stay in one cell, even when the text contains several commas.
+</details>
 
-**[kin-openapi · #1547](https://github.com/getkin/kin-openapi/pull/1547)**<br>
-Local path references now survive an OpenAPI 2 to 3 conversion.
+<details>
+<summary><strong>kin-openapi</strong> · Why did an API upgrade leave an empty route?</summary>
 
-**[tmuxinator · #1036](https://github.com/tmuxinator/tmuxinator/pull/1036)**<br>
-Bash now completes the path after `--project-config`, including folders with spaces.
+The old path pointed to another path in the same file. Converting the document from Swagger 2 to OpenAPI 3 dropped the reference. Keeping it lets the resolver find the original GET operation.
 
-[More patches](https://jayantkjais.github.io/#patches) · [All public merges](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [Achievements](https://github.com/jayantkjais?tab=achievements)
+[Follow the reference](https://jayantkjais.github.io/#kin-openapi) · [Read PR #1547](https://github.com/getkin/kin-openapi/pull/1547)
+
+</details>
+
+[Source](https://github.com/jayantkjais?tab=repositories&type=source) · [Achievements](https://github.com/jayantkjais?tab=achievements) · [Credits](assets/README.md)

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="174" viewBox="0 0 410 174" role="img" aria-labelledby="title">
+  <title id="title">Inbox Run. Follow one test phrase from the form to the receiving inbox and back.</title>
+  <style>
+    text{font-family:'Helvetica Neue',Arial,sans-serif;fill:#0f322b}
+    .base{fill:#e1f3eb;stroke:#a9d7c5}
+    .lead{font-size:26px;letter-spacing:-1px;font-weight:700}
+    .caption{font-size:16px;letter-spacing:-.25px;fill:#28584b}
+    .ink{stroke:#0f322b}.wire{stroke:#20775f}.disk{fill:#167257}.tick{stroke:#ecfff6}
+    .step{font-size:15px;font-weight:600;text-anchor:middle}
+    @media(prefers-color-scheme:dark){
+      text{fill:#e0fff1}.caption{fill:#b4dccc}.ink{stroke:#e0fff1}
+      .base{fill:#182e29;stroke:#335c50}.wire{stroke:#77c3a9}.disk{fill:#89dfbc}.tick{stroke:#0e392d}
+    }
+    @media(prefers-reduced-motion:no-preference){
+      .wire{animation:trace .5s 1.25s ease-out backwards}
+      .return{animation-delay:2.14s}
+      .tick{animation:stamp .43s .93s ease-out backwards;transform-origin:center;transform-box:fill-box}
+      .arrive{animation-delay:1.87s}.reply{animation-delay:2.62s}
+      @keyframes trace{from{opacity:.4}60%{stroke-width:4}}
+      @keyframes stamp{from{opacity:.65}54%{transform:scale(1.36)}}
+    }
+  </style>
+  <rect class="base" x="2" y="2" width="406" height="170" rx="14"/>
+  <g transform="translate(24 20) scale(.45)">
+    <path d="m4 29 29-23q5-4 10 0l29 23v30q0 5-5 5H9q-5 0-5-5Z" fill="#083c34"/>
+    <path d="M14 10H62V47H14Z" fill="#fff8db" stroke="#095246" stroke-width="3"/>
+    <path d="m30 24 6 6 12-13" fill="none" stroke="#087358" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="m4 28 34 19 34-19v31q0 5-5 5H9q-5 0-5-5Z" fill="#118168"/>
+    <path d="m6 62 27-18q5-3 10 0l27 18" fill="#09624f" stroke="#ffeebd" stroke-width="2"/>
+  </g>
+  <text class="lead" x="69" y="45">Inbox Run</text>
+  <path class="ink" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" d="M367 43l14-14m-13 0h13v13"/>
+  <text x="26" y="72" class="caption">Check contact form delivery</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path class="wire" d="M77 113h108" stroke-width="2"/>
+    <path class="wire return" d="M225 113h108" stroke-width="2"/>
+    <g class="disk">
+      <circle cx="57" cy="113" r="14"/><circle cx="205" cy="113" r="14"/><circle cx="353" cy="113" r="14"/>
+    </g>
+    <g stroke-width="2.7">
+      <path class="tick" d="M50 113l5 5 9-10"/>
+      <path class="tick arrive" d="M198 113l5 5 9-10"/>
+      <path class="tick reply" d="M346 113l5 5 9-10"/>
+    </g>
+  </g>
+  <g class="step"><text x="57" y="151">Sent</text><text x="205" y="151">Received</text><text x="353" y="151">Replied</text></g>
+</svg>

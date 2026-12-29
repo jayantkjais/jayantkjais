@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="135" viewBox="0 0 170 135" role="img" aria-label="Rowdock. Find duplicate rows. Blue repeats on lines two and four.">
+ <style>
+ text{font-family:Helvetica,Arial,sans-serif;fill:#251d43}rect{fill:#f0ebff;stroke:#c8b9eb}.arr{stroke:#251d43}
+ @media(prefers-color-scheme:dark){rect{fill:#262235;stroke:#51436e}text{fill:#f4eeff}.arr{stroke:#f4eeff}}
+ @media(prefers-reduced-motion:no-preference){.mark{transform-origin:20px 92px;animation:pick .6s 1s ease-out backwards}@keyframes pick{from{opacity:.62} 48%{transform:scaleX(1.07)}}}
+ </style>
+ <rect x="2" y="2" width="166" height="131" rx="10"/>
+ <text x="15" y="31" font-size="20" letter-spacing="-.8" font-weight="700">Rowdock</text>
+ <path class="arr" d="M141 29l10-10m-9 0h9v9" fill="none" stroke-width="2"/>
+ <text x="15" y="53" font-size="15">Find duplicates</text>
+ <path class="mark" d="M16 73H123M16 113H123" stroke="#9670ed" stroke-opacity=".34" stroke-width="18"/>
+ <g font-size="16" font-weight="600">
+   <text x="22" y="79">2<tspan x="51">blue</tspan></text>
+   <text x="22" y="99" font-weight="400">3<tspan x="51">green</tspan></text>
+   <text x="22" y="119">4<tspan x="51">blue</tspan></text>
+ </g>
+ <path d="M130 73h7q4 0 4 5v10l5 5-5 5v10q0 5-4 5h-7" fill="none" stroke="#9a75de" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="135" viewBox="0 0 170 135" role="img" aria-label="Inbox Run. Test form delivery.">
+ <style>
+ text{font-family:Helvetica,Arial,sans-serif;fill:#0f322b}rect{fill:#e1f3eb;stroke:#a9d7c5}.arr{stroke:#0f322b}.disk{fill:#137557}.tick{stroke:#fff}
+ @media(prefers-color-scheme:dark){rect{fill:#182e29;stroke:#335c50}text{fill:#e0fff1}.arr{stroke:#e0fff1}.disk{fill:#89dfbc}.tick{stroke:#0e392d}}
+ @media(prefers-reduced-motion:no-preference){.tick{animation:go .46s .85s ease-out backwards;transform-box:fill-box;transform-origin:center}.b{animation-delay:1.72s}.c{animation-delay:2.25s}@keyframes go{from{opacity:.68}55%{transform:scale(1.36)}}}
+ </style>
+ <rect x="2" y="2" width="166" height="131" rx="10"/>
+ <text x="15" y="31" font-size="20" letter-spacing="-.8" font-weight="700">Inbox Run</text>
+ <path class="arr" d="M141 29l10-10m-9 0h9v9" fill="none" stroke-width="2"/>
+ <text x="15" y="53" font-size="15">Test a form</text>
+ <g class="disk"><path d="M30 95h110" stroke="#469878" stroke-width="2"/><circle cx="30" cy="95" r="13"/><circle cx="85" cy="95" r="13"/><circle cx="140" cy="95" r="13"/></g>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"><path class="tick" d="M24 95l4 4 8-8"/><path class="tick b" d="M79 95l4 4 8-8"/><path class="tick c" d="M134 95l4 4 8-8"/></g>
+</svg>
