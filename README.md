@@ -14,12 +14,14 @@ I build Python and JavaScript tools that catch problems before a data import or 
 - [Static Copy Diff](https://github.com/jayantkjais/static-copy-diff) compares visible text in two HTML snapshots and can ignore navigation and footers.
 <!-- oss-tools:end -->
 
-The tools are MIT-licensed and ship with examples you can run locally. Here are the release and test links for the two tools shown above.
+The tools are MIT-licensed and ship with examples you can run locally. Each project has a release and a public test history.
 
 | Project | Release | Tests |
 | --- | --- | --- |
 | CSV Intake Check | [Latest release](https://github.com/jayantkjais/csv-intake-check/releases/latest) | [GitHub Actions](https://github.com/jayantkjais/csv-intake-check/actions/workflows/tests.yml) |
 | Pages Redirect Check | [Latest release](https://github.com/jayantkjais/pages-redirect-check/releases/latest) | [GitHub Actions](https://github.com/jayantkjais/pages-redirect-check/actions/workflows/tests.yml) |
+| Static Copy Diff | [Latest release](https://github.com/jayantkjais/static-copy-diff/releases/latest) | [GitHub Actions](https://github.com/jayantkjais/static-copy-diff/actions/workflows/tests.yml) |
+
 
 ## Run the examples
 
