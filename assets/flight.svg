@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 52" role="img" aria-label="A folded orange swift">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .wing { animation: flap .6s .08s cubic-bezier(.45,0,.28,1) 2; transform-origin: 37px 18px }
+      .bird { animation: glide 1.4s ease-out; transform-origin: 34px 24px }
+    }
+    @keyframes flap { 48% { transform: skewY(-18deg) scaleY(.36) } }
+    @keyframes glide { 0% { transform:translate(-3px,4px) rotate(6deg) } 47% { transform: translate(1px,-2px) rotate(-3deg) } }
+  </style>
+  <g class="bird" transform="translate(3 0)">
+    <path fill="#fe5426" d="M10 23 48 1 37 16 60 13 48 21 43 29 26 37 6 52 15 32 2 41Z"/>
+    <path fill="#bb2917" d="M15 32 37 16 26 37 6 52Z"/>
+    <path fill="#ff9955" d="M11 21 37 16 15 32 2 41Z"/>
+    <g class="wing"><path fill="#ee3615" d="M1 4 37 16 12 22Z"/><path fill="#ab3017" d="M1 4 37 16 12 15Z"/></g>
+    <path fill="#fff8f3" d="M42 19 48 18 44 21Z"/>
+  </g>
+</svg>

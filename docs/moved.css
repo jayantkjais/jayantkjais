@@ -1,0 +1,16 @@
+body {
+  font: 1rem/1.65 system-ui, sans-serif;
+  margin: 0 auto;
+  max-width: 34rem;
+  padding: 10vh 1.5rem 3rem;
+}
+
+h1, h2 {
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+a { text-underline-offset: 0.18em; }
+ul { padding-left: 1.3rem; }
+li { padding-block: 0.3rem; }
+summary { cursor: pointer; }

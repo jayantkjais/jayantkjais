@@ -1,67 +1,30 @@
-<p align="center">
-  <a href="https://jayantkjais.github.io/jayantkjais/">
-    <img width="100%" src="docs/crossing.svg" alt="Jayant Jaiswal · Open-source developer tools. Open the interactive examples.">
-  </a>
-</p>
+<h1><img src="assets/flight.svg" width="56" height="44" align="absmiddle" alt=""> Hi, I’m Jayant.</h1>
 
-I write **Python and JavaScript** tools for website releases and data imports. My [copy checker](https://jayantkjais.github.io/jayantkjais/examples/returns.html) compares the words on two pages. In the sample, a return window drops from 30 days to 14.
+I write Python and JavaScript tools for the last checks before a website goes live. [Try them in your browser](https://jayantkjais.github.io/)
 
-<p align="center">
-  <a href="https://jayantkjais.github.io/jayantkjais/"><strong>Interactive demos</strong></a> &nbsp;·&nbsp;
-  <a href="#open-source-tools">Tools</a> &nbsp;·&nbsp;
-  <a href="#merged-upstream">Patches</a> &nbsp;·&nbsp;
-  <a href="https://github.com/jayantkjais?tab=repositories&amp;type=source">Source</a>
-</p>
+<a href="https://jayantkjais.github.io/"><picture>
+  <source media="(max-width: 550px)" srcset="assets/valley-close.svg">
+  <img src="assets/valley.svg" alt="An orange train crosses the valley. Open my portfolio to run the train and try the tools." width="100%">
+</picture></a>
 
-## Open-source tools
+## Projects
 
 <!-- oss-tools:start -->
-
-| Project | Example |
-| --- | --- |
-| <img src="docs/icons/pages-redirect-check.svg" width="24" align="absmiddle" alt=""> [Pages Redirect Check](https://github.com/jayantkjais/pages-redirect-check) | Which Cloudflare Pages rule handles an old URL? [Try a path](https://jayantkjais.github.io/jayantkjais/#pages-redirect-check) |
-| <img src="docs/icons/csv-intake-check.svg" width="24" align="absmiddle" alt=""> [CSV Intake Check](https://github.com/jayantkjais/csv-intake-check) | Which two rows share the same item and batch? [Compare files](https://jayantkjais.github.io/jayantkjais/#csv-intake-check) |
-| <img src="docs/icons/static-copy-diff.svg" width="24" align="absmiddle" alt=""> [Static Copy Diff](https://github.com/jayantkjais/static-copy-diff) | Did the article change, or just the footer? [Filter a diff](https://jayantkjais.github.io/jayantkjais/#static-copy-diff) |
-| <img src="docs/icons/contact-form-checklist.svg" width="24" align="absmiddle" alt=""> [Contact Form Checklist](https://github.com/jayantkjais/contact-form-checklist) | Does a test inquiry reach the right inbox? [Run the checklist](https://jayantkjais.github.io/contact-form-checklist/) |
+<p><a href="https://github.com/jayantkjais/pages-redirect-check"><img src="docs/icons/pages-redirect-check.svg" width="24" height="24" align="absmiddle" alt=""> <strong>Routefinch</strong></a>&nbsp; · &nbsp;Cloudflare redirects<br>Trace a URL through your Cloudflare Pages rules. <a href="https://jayantkjais.github.io/#pages-redirect-check">Test a path ↗</a></p>
+<p><a href="https://github.com/jayantkjais/csv-intake-check"><img src="docs/icons/csv-intake-check.svg" width="24" height="24" align="absmiddle" alt=""> <strong>Rowdock</strong></a>&nbsp; · &nbsp;CSV imports<br>Find duplicate records using two columns together. <a href="https://jayantkjais.github.io/#csv-intake-check">Check a CSV ↗</a></p>
+<p><a href="https://github.com/jayantkjais/static-copy-diff"><img src="docs/icons/static-copy-diff.svg" width="24" height="24" align="absmiddle" alt=""> <strong>Textwake</strong></a>&nbsp; · &nbsp;Website copy<br>Compare the words on two versions of an HTML page. <a href="https://jayantkjais.github.io/#static-copy-diff">Read a diff ↗</a></p>
+<p><a href="https://github.com/jayantkjais/contact-form-checklist"><img src="docs/icons/contact-form-checklist.svg" width="24" height="24" align="absmiddle" alt=""> <strong>Inbox Run</strong></a>&nbsp; · &nbsp;Form delivery<br>Follow a test message from a contact form to the inbox. <a href="https://jayantkjais.github.io/contact-form-checklist/">Try the checklist ↗</a></p>
 <!-- oss-tools:end -->
-
-<details>
-<summary><strong>Worked example</strong> · Why a CSV needs two key columns</summary>
-
-A store can stock the same item in two batches. Treating the item name alone as a unique key would flag both batches. Checking the item and the batch together catches the repeated record on line 4.
-
-```csv
-item,batch,quantity
-notebook,blue,15
-notebook,green,8
-notebook,blue,15
-```
-
-From a [CSV Intake Check checkout](https://github.com/jayantkjais/csv-intake-check#quick-start), run
-
-```sh
-python3 csv_intake_check.py examples/inventory-duplicate.csv --key item --key batch
-```
-
-```text
-line 4: duplicate_key: Key duplicates record starting on line 2.
-```
-
-[Compare both exports](https://jayantkjais.github.io/jayantkjais/#csv-intake-check) · [Read the test cases](https://github.com/jayantkjais/csv-intake-check/tree/main/tests)
-
-</details>
 
 ## Merged upstream
 
-I also contribute fixes to OpenAPI libraries, command-line tools and editor plugins.
+**[Vim Table Mode · #254](https://github.com/dhruvasagar/vim-table-mode/pull/254)**<br>
+Quoted CSV fields stay in one cell, even when the text contains several commas.
 
-| Project | Change |
-| --- | --- |
-| [kin-openapi · #1547](https://github.com/getkin/kin-openapi/pull/1547) | Preserved local path references during OpenAPI 2 to 3 conversion. |
-| [Vim Table Mode · #254](https://github.com/dhruvasagar/vim-table-mode/pull/254) | Kept quoted CSV fields together when converting rows into a table. |
-| [tmuxinator · #1036](https://github.com/tmuxinator/tmuxinator/pull/1036) | Fixed Bash completion for projects in custom configuration paths. |
-| [Cascadia · #115](https://github.com/andybalholm/cascadia/pull/115) | Corrected how the CSS selector engine parses a select element’s size. |
-| [VimTeX · #3342](https://github.com/lervag/vimtex/pull/3342) | Recognized spaces before optional arguments in LaTeX commands. |
-| [Vim Airline · #2780](https://github.com/vim-airline/vim-airline/pull/2780) | Refreshed the tabline when a file changed in an inactive split. |
+**[kin-openapi · #1547](https://github.com/getkin/kin-openapi/pull/1547)**<br>
+Local path references now survive an OpenAPI 2 to 3 conversion.
 
-[All public upstream merges](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [GitHub achievements](https://github.com/jayantkjais?tab=achievements)
+**[tmuxinator · #1036](https://github.com/tmuxinator/tmuxinator/pull/1036)**<br>
+Bash now completes the path after `--project-config`, including folders with spaces.
+
+[More patches](https://jayantkjais.github.io/#patches) · [All public merges](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [Achievements](https://github.com/jayantkjais?tab=achievements)

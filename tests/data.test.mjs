@@ -1,3 +1,4 @@
+import { runInNewContext } from 'node:vm';
 import { test } from 'node:test';
 import { strict as assert } from 'node:assert';
 import { readFile } from 'node:fs/promises';
@@ -84,4 +85,21 @@ test('the offline return policy is script-free and all sample links resolve', as
   for (const id of anchors) assert(html.includes('id="' + id + '"'));
   assert(!/<(?:script|iframe|img|link)\b/i.test(html));
   assert.match(html, /default-src 'none'/);
+});
+
+test('bookmarks keep query strings and fragments on the portfolio origin', async () => {
+  const script = await readFile(new URL('../docs/moved.js', import.meta.url), 'utf8');
+  const index = await readFile(new URL('../docs/index.html', import.meta.url), 'utf8');
+  assert.match(index, /<script src="moved\.js"><\/script>/);
+  for (const [search, hash] of [
+    ['', ''],
+    ['?view=compact', '#pages-redirect-check'],
+    ['?from=https://example.com', '#//example.com'],
+    ['', '#patches'],
+  ]) {
+    const targets = [];
+    const location = { search, hash, replace: (url) => targets.push(url) };
+    runInNewContext(script, { location });
+    assert.deepEqual(targets, ['https://jayantkjais.github.io/' + search + hash]);
+  }
 });
