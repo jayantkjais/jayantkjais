@@ -1,51 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 216" role="img" aria-labelledby="title desc">
-  <title id="title">Jayant Jaiswal</title><desc id="desc">A release check at night. The three layers fit together and a check mark lights up.</desc>
-  <defs>
-    <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.35" fill="#879bff"/></pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 174" role="img" aria-labelledby="name description">
+  <title id="name">Jayant Jaiswal</title>
+  <desc id="description">A copper paper swift follows a loop through the night sky.</desc>
   <style>
-    .layer{stroke:#111830;stroke-width:2.2;stroke-linejoin:round}
-    @media(prefers-reduced-motion:no-preference){
-      #sheet{animation:join 3.8s .24s cubic-bezier(.54,.01,.2,1) both}
-      #arrow{animation:slide 3.8s .24s cubic-bezier(.54,.01,.2,1) both}
-      #tick{animation:check 2s .5s ease-out both}
+    @media (prefers-reduced-motion: no-preference) {
+      #trail { animation: trace 1.25s .08s ease-out backwards; }
+      #swift { animation: lift .95s .3s cubic-bezier(.22,.75,.27,1) backwards; transform-origin: 773px 75px; }
     }
-    @keyframes join{0%,100%{transform:translateY(0)}40%,58%{transform:translateY(58px)}}
-    @keyframes slide{0%,100%{transform:translateY(0)}40%,58%{transform:translateY(29px)}}
-    @keyframes check{from{stroke-dashoffset:44}to{stroke-dashoffset:0}}
+    @keyframes trace { from { stroke-dashoffset: .32; } to { stroke-dashoffset: 0; } }
+    @keyframes lift { from { transform: translate(-32px,18px) rotate(9deg); } }
   </style>
-  <rect x="1" y="1" width="878" height="214" rx="20" fill="#151b2c" stroke="#374064" stroke-width="2"/>
-  <g transform="translate(42 38)">
-    <rect width="62" height="58" rx="10" fill="#4056f1"/>
-    <path d="M10 11h18v23a9 9 0 0 1-18 0m25-23h17v23a8.5 8.5 0 0 1-17 0" stroke="#fffef1" stroke-width="6.6" fill="none"/>
-    <path id="tick" d="m26 44 7 7 16-16" stroke-dasharray="44" fill="none" stroke="#ffbc68" stroke-width="5.4"/>
+  <text x="4" y="101" fill="#f3f3ee" font-family="system-ui, -apple-system, Arial, sans-serif" font-size="70" font-weight="710" letter-spacing="-3">Jayant Jaiswal</text>
+  <path id="trail" pathLength="1" stroke-dasharray="1" d="M7 139C235 126 400 175 550 114 675 63 588 16 574 67 555 134 652 136 725 101" fill="none" stroke="#ed865f" stroke-linecap="round" stroke-width="2.2"/>
+  <g id="swift">
+    <path fill="#ff7640" d="M716 23 764 41 810 17 788 47 834 41 810 57 800 73 766 89 726 119 744 79 718 97 738 59Z"/>
+    <path fill="#ce3e18" d="M716 23 764 41 788 47 738 59Z"/>
+    <path fill="#ffb780" d="M738 59 788 47 744 79 718 97Z"/>
+    <path fill="#ed4b23" d="M744 79 788 47 766 89 726 119Z"/>
+    <path fill="#fff8f3" d="M798 53 810 51 802 57Z"/>
   </g>
-  <text x="123" y="73" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="550" letter-spacing="2" fill="#afc2ff">@jayantkjais</text>
-  <text x="37" y="164" font-family="ui-sans-serif,system-ui,-apple-system,sans-serif" font-size="68" font-weight="770" letter-spacing="-3.8" fill="#fffef1">Jayant Jaiswal</text>
-  <g transform="translate(564 7)">
-    <path d="m13 146 232-76m-204 115 224-75m-209 70V49m190 118V42m-93 145V68" fill="none" stroke="#6376ab" stroke-dasharray="3 5" stroke-width="1.2"/>
-    <path d="M23 46q13 0 13-13 0 13 13 13-13 0-13 13 0-13-13-13m225 123q13 0 13-13 0 13 13 13-13 0-13 13 0-13-13-13M98 25h11m-5-6v12" fill="none" stroke="#ffdb86" stroke-width="2"/>
-    <path d="m48 155 99-35 116 35-114 39Z" fill="url(#dots)"/>
-    <g class="layer">
-      <path d="m44 126 208 4v17l-108 39-100-39Z" fill="#6276ec"/>
-      <path d="m44 126 107-35 101 39-108 39Z" fill="#b3c4fb"/>
-      <path d="m144 169v17M82 128l67-22 59 23-65 23Z" fill="#ffffff"/>
-      <path d="m117 126 33-11m-21 17 33-11m-21 17 18-6" fill="none" stroke-width="3"/>
-      <g id="arrow">
-        <path d="M48 86v9l97 36 105-36v-9Z" fill="#d58339"/>
-        <path d="M48 86 151 51l99 35-105 36Z" fill="#ffc068"/>
-        <path d="m97 81 37-13 48 17 13-4-4 14-40 1 13-5-31-11-21 7Z" fill="#fffef4"/>
-        <path d="m103 90 12-3 23 8-8 4 29 1-4-11-5 3-22-9Z" fill="#3449ed"/>
-      </g>
-      <g id="sheet">
-        <path d="M57 50v9l88 31 98-33v-9Z" fill="#8299eb"/>
-        <path d="m57 50 95-31 91 29-98 33Z" fill="#ecf1ff"/>
-        <path d="m82 50 69-23 65 21-70 24Z" fill="none"/>
-        <path d="m82 50 69-23 14 5-69 23Z" fill="#4058f1"/>
-        <path d="m113 61 69-23m-52 29 70-23m-88-4 64 22m-40-30 64 22" fill="none" stroke-width="1.4"/>
-        <path d="m96 55 30-10 17 6-30 10Z" fill="#82eacd" stroke-width="1.2"/>
-      </g>
-      <circle cx="259" cy="40" r="22" fill="#92efc7"/><path d="m248 39 8 8 14-16" fill="none" stroke-width="4.3"/>
-    </g>
-  </g>
+  <path fill="#f3e3d9" d="m673 29 1.7 5.3L680 36l-5.3 1.7L673 43l-1.7-5.3L666 36l5.3-1.7ZM833 98l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/>
 </svg>

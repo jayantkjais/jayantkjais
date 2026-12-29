@@ -1,5 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 80" role="img" aria-label="Jayant Jaiswal">
- <path d="M2 0h84v80H2z" fill="#243fde"/>
- <path d="M16 15h23v32a11.5 11.5 0 0 1-23 0m33-32h23v32a11.5 11.5 0 0 1-23 0" fill="none" stroke="#fffef1" stroke-width="9"/>
- <path d="m39 61 9 9 20-20" fill="none" stroke="#ffad45" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 52" role="img" aria-labelledby="title">
+  <title id="title">A swift in flight</title>
+  <path fill="#ed4b23" d="M1 4 25 13 48 1 37 16 60 13 48 21 43 29 26 37 6 52 15 32 2 41 12 22Z"/>
+  <path fill="#a42d13" d="M1 4 25 13 37 16 12 22Z"/>
+  <path fill="#ff9058" d="M12 22 37 16 15 32 2 41Z"/>
+  <path fill="#c33517" d="M15 32 37 16 26 37 6 52Z"/>
+  <path fill="#fff8f3" d="M42 19 48 18 44 21Z"/>
 </svg>

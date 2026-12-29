@@ -7,13 +7,13 @@
   </a>
 </p>
 
-I build **Python and JavaScript tools** for website releases and data imports. I like bugs you can reproduce with four lines of CSV or a single URL.
+I build **Python and JavaScript tools** for data imports and website releases. My favorite bug reports fit in four lines of CSV or a single URL.
 
 <p align="center">
-  <a href="https://jayantkjais.github.io/jayantkjais/"><strong>Try the examples</strong></a> &nbsp;·&nbsp;
+  <a href="https://jayantkjais.github.io/jayantkjais/"><strong>Live demos</strong></a> &nbsp;·&nbsp;
   <a href="#open-source-tools">Tools</a> &nbsp;·&nbsp;
   <a href="#merged-upstream">Patches</a> &nbsp;·&nbsp;
-  <a href="https://github.com/jayantkjais?tab=repositories&amp;type=source">Repos</a>
+  <a href="https://github.com/jayantkjais?tab=repositories&amp;type=source">Source</a>
 </p>
 
 ## Open-source tools
@@ -67,4 +67,4 @@ I also contribute fixes to OpenAPI libraries, command-line tools and editor plug
 | [VimTeX · #3342](https://github.com/lervag/vimtex/pull/3342) | Recognized spaces before optional arguments in LaTeX commands. |
 | [Vim Airline · #2780](https://github.com/vim-airline/vim-airline/pull/2780) | Refreshed the tabline when a file changed in an inactive split. |
 
-[All public upstream merges](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [GitHub achievements](https://github.com/jayantkjais?tab=achievements) · [Muse Codes guide](https://muse.jayantjaiswal.com/)
+[All public upstream merges](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [GitHub achievements](https://github.com/jayantkjais?tab=achievements)
