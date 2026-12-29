@@ -26,7 +26,7 @@
 <details>
 <summary>Trace an old Cloudflare Pages URL to its new location</summary>
 
-From the [Pages Redirect Check checkout](https://github.com/jayantkjais/pages-redirect-check#quick-start), run:
+From the [Pages Redirect Check checkout](https://github.com/jayantkjais/pages-redirect-check#preview-which-redirect-matches-a-path), run:
 
 ```sh
 node bin/pages-redirect-check.js --path /old-news/2024/sports-day examples/_redirects
