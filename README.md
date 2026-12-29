@@ -73,6 +73,7 @@ Path "/old-news/2024/sports-day": line 4, 301 redirect to "/news/2024/sports-day
 | Vim Airline | Refreshed the tabline when a file changed in an inactive split. [PR #2780](https://github.com/vim-airline/vim-airline/pull/2780) |
 | VimTeX | Recognized LaTeX commands with spaces before optional arguments. [PR #3342](https://github.com/lervag/vimtex/pull/3342) |
 | Cascadia | Updated select-size parsing in the CSS selector engine and incorporated maintainer feedback on the parser design. [PR #115](https://github.com/andybalholm/cascadia/pull/115) |
+| Vim Table Mode | Preserved quoted CSV fields when turning lines into a table and fixed test isolation for custom delimiters. [PR #254](https://github.com/dhruvasagar/vim-table-mode/pull/254) |
 | kin-openapi | Preserved local path references when converting OpenAPI 2 documents to OpenAPI 3. [PR #1547](https://github.com/getkin/kin-openapi/pull/1547) |
 
 [Browse my public upstream merges](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [GitHub achievement: Pull Shark ×2](https://github.com/jayantkjais?achievement=pull-shark&tab=achievements)
