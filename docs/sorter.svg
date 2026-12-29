@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+ <title id="title">A release taking shape</title>
+ <desc id="desc">A CSV grid, redirect arrows and a marked-up page fit together in an exploded technical drawing.</desc>
+ <defs>
+  <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#232529"/></pattern>
+  <pattern id="mesh" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-2 3L3-2m-5 13L11-2m-5 13L11 6" fill="none" stroke="#253aea" stroke-width="1.6"/></pattern>
+ </defs>
+ <style>
+  :root{--pen:#1d222c;--ground:#f8f8f2;--blue:#3549ed;--fill:#e1e6ff;--amber:#ffad47;--paper:#fffef6}
+  @media(prefers-color-scheme:dark){:root{--pen:#f2f2de;--ground:#15171b;--blue:#8799ff;--fill:#343b57;--amber:#ffb65e;--paper:#26292e}}
+  path,rect,circle,ellipse,polygon{vector-effect:non-scaling-stroke}
+  .guides{stroke:var(--pen);fill:none;stroke-width:1.3;stroke-dasharray:3.5 5;opacity:.57}
+  .part{stroke:#1d222c;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .slot{stroke:#1d222c;stroke-width:1.25}
+  @keyframes dock{0%{transform:translate(0,0)} 35%,55%{transform:translate(0,118px)}100%{transform:translate(0,0)}}
+  @keyframes glide{0%{transform:translate(0,0)} 35%,55%{transform:translate(0,59px)}100%{transform:translate(0,0)}}
+  @keyframes signal{0%,24%,92%,100%{stroke-dashoffset:52}40%,73%{stroke-dashoffset:0}}
+  @media(prefers-reduced-motion:no-preference){
+    .data{animation:dock 4.15s .35s cubic-bezier(.55,.02,.18,1) both}
+    .route{animation:glide 4.15s .35s cubic-bezier(.55,.02,.18,1) both}
+    .tick{animation:signal 4.15s .35s ease-in-out both}
+  }
+ </style>
+ <g class="guides">
+  <path d="M64 74v155m164-201v152m184-99v155M249 135v161M4 247l180 62m-167-106 210 74m-200-105 211 73m-206-104 212 72M253 41l193 67M263 270l192-69M281 226l170-60M73 74 206 28"/>
+ </g>
+ <g fill="none" stroke="var(--pen)" stroke-width="1.65" stroke-linecap="square">
+  <path d="M14 158h19m-9.5-9v18M399 282h22m-11-11v22M393 34h17m-8.5-8v16M63 32h16m-8-8v16"/>
+  <circle cx="432" cy="138" r="5"/><circle cx="66" cy="285" r="3"/>
+ </g>
+ <path fill="url(#mesh)" d="m55 240 187-59 185 63-192 68Z"/>
+ <g class="part">
+  <path fill="#172444" d="m51 208 188-53 178 61v19l-184 65-182-66Z"/>
+  <path fill="#647afa" d="m51 208 182 63v29L51 234Z"/>
+  <path fill="#3449ed" d="m233 271 184-55v19l-184 65Z"/>
+  <path fill="#e2e7ff" d="m51 208 187-59 179 67-184 65Z"/>
+  <path fill="#fffdf2" d="m91 210 144-47 140 52-140 51Z"/>
+  <path fill="none" stroke-width="4" d="m162 204 74-24 40 14m-86 24 48-16m-19 29 44-15"/>
+  <path fill="#ffad47" d="m285 236 16-5 16-59 16-6 4 7-14 5-15 57-22 8Z"/>
+  <circle cx="83" cy="231" r="4" fill="#a6f0be"/><circle cx="99" cy="237" r="4" fill="#fffbed"/>
+ </g>
+ <g class="route">
+  <g class="part">
+   <path d="M64 138v11l173 62 164-55v-13Z" fill="#a75813"/>
+   <path d="m64 138 168-52 169 57-164 57Z" fill="#ffb150"/>
+   <path d="m116 134 86-27 97 34 49-16-9 26-78 5 24-9-86-29-66 22Z" fill="#fffef3"/>
+   <path d="m138 140 30 10 72-24 22 7-71 25 21 8-67 4Z" fill="#3449ed"/>
+   <path d="m110 158 8 3m3 1 25 9m153 15 22-7" fill="none" class="slot"/>
+  </g>
+ </g>
+ <g class="data">
+  <g class="part">
+   <path d="M78 70v11l159 58 154-53V74Z" fill="#bec6ed"/>
+   <path d="M78 70 234 20l157 54-154 54Z" fill="#fffef6"/>
+   <path d="m112 70 123-39 120 42-117 42Z" fill="none"/>
+   <path d="m112 70 123-39 21 8-120 39Z" fill="#3449ed"/>
+   <path d="m138 79 120-40m-94 49 119-40m-95 49 118-41m-94 49 118-40M170 51l122 44M206 40l119 43" fill="none" class="slot"/>
+   <path d="m164 88 58-19 26 9-60 19Z" fill="#9fe7cb"/>
+   <path d="m212 105 58-19 26 9-58 20Z" fill="#9fe7cb"/>
+  </g>
+  <path d="m64 68-39-14m379 24 38 14M235 7V2" stroke="var(--pen)" stroke-width="1.4" fill="none"/>
+ </g>
+ <g stroke="#1d222c" stroke-width="2" fill="none">
+  <path d="m348 247 40-14v13l-40 14Z" fill="#1d222c"/>
+  <path d="m356 250 25-9" stroke="#9fe7cb" stroke-width="3"/>
+ </g>
+ <circle cx="414" cy="62" r="30" fill="#ffb150" stroke="#1d222c" stroke-width="2"/>
+ <path d="m399 62 10 10 19-21" fill="none" stroke="#1d222c" stroke-width="5"/>
+ <path d="m399 62 10 10 19-21" class="tick" stroke-dasharray="52" fill="none" stroke="#fffef6" stroke-width="5"/>
+</svg>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <title>Jayant Jaiswal · Open-source tools for data imports and website releases</title>
+  <meta name="description" content="Try Jayant Jaiswal’s open-source tools for validating CSV imports, testing Cloudflare Pages redirect rules and reviewing HTML text changes. Includes real examples and GitHub source.">
+  <meta property="og:title" content="Jayant Jaiswal · Open-source tools">
+  <meta property="og:description" content="Trace a redirect, spot a duplicate row, or review a copy change before you deploy.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://jayantkjais.github.io/jayantkjais/">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="main.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#tools">Skip to examples</a>
+  <header>
+    <a href="./" class="brand"><img alt="" src="mark.svg" width="40" height="37">Jayant Jaiswal</a>
+    <nav aria-label="Main">
+      <a href="#tools">Tools</a>
+      <a href="#patches">Patches</a>
+      <a href="https://github.com/jayantkjais" class="gh">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <h1>Catch mistakes<br>before you <em>ship.</em></h1>
+        <p>I’m Jayant. I build Python and JavaScript tools to check spreadsheet imports, website redirects and changes to page copy.</p>
+      </div>
+      <img src="sorter.svg" alt="Three layers of a release check fit together, with a table, redirect paths and page text" width="480" height="320">
+    </section>
+    <section id="tools" aria-labelledby="tool-title">
+      <div class="headline"><h2 id="tool-title">Try a tool</h2><span>Examples run in your browser</span></div>
+      <div class="desk">
+        <nav aria-label="Choose a tool" class="tools">
+          <a href="#pages-redirect-check" aria-current="location"><img width="42" height="42" alt="" src="icons/pages-redirect-check.svg"><span>Pages Redirect Check<small>Cloudflare Pages</small></span></a>
+          <a href="#csv-intake-check"><img width="42" height="42" alt="" src="icons/csv-intake-check.svg"><span>CSV Intake Check<small>Data imports</small></span></a>
+          <a href="#static-copy-diff"><img width="42" height="42" alt="" src="icons/static-copy-diff.svg"><span>Static Copy Diff<small>Website copy</small></span></a>
+          <a href="https://jayantkjais.github.io/contact-form-checklist/"><img width="42" height="42" alt="" src="icons/contact-form-checklist.svg"><span>Contact Form Checklist<small>Open checklist ↗</small></span></a>
+        </nav>
+        <div class="showcase">
+          <article id="pages-redirect-check" aria-labelledby="pages-title">
+            <p class="name">Pages Redirect Check</p>
+            <h3 id="pages-title">Where will this URL go?</h3>
+            <p>Try a path against the example <code>_redirects</code> file. This preview runs the same matching code as the CLI.</p>
+            <div class="controls">
+              <label for="pathname">Request path</label>
+              <div class="query"><input id="pathname" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="512" value="/old-news/2024"><button id="restore">Reset</button></div>
+            </div>
+            <div class="rules">
+              <code data-line="1"># Example school website redirects</code>
+              <code data-line="2">/admissions /enrolment 301</code>
+              <code data-line="3">/term-dates /families/calendar 302</code>
+              <code data-line="4">/old-news/* /news/:splat 301</code>
+            </div>
+            <output for="pathname" id="route">301 redirect to /news/2024</output>
+            <details>
+              <summary>Run the CLI locally</summary>
+              <pre><code id="route-command">node bin/pages-redirect-check.js --path /old-news/2024 examples/_redirects</code></pre>
+            </details>
+            <div class="project-links"><a href="https://github.com/jayantkjais/pages-redirect-check">Repository ↗</a><a href="https://github.com/jayantkjais/pages-redirect-check/blob/main/examples/_redirects">Example file ↗</a></div>
+          </article>
+          <article id="csv-intake-check" aria-labelledby="csv-title">
+            <p class="name">CSV Intake Check</p>
+            <h3 id="csv-title">Which record appears twice?</h3>
+            <p>The same item can appear in several batches. Check the two fields together to catch a repeated pair.</p>
+            <fieldset>
+              <legend>Inventory export</legend>
+              <label><input type="radio" name="csv" value="duplicate" checked><span>Duplicate row</span></label>
+              <label><input type="radio" name="csv" value="corrected"><span>Corrected file</span></label>
+            </fieldset>
+            <table>
+              <thead><tr><th>Line</th><th>Item</th><th>Batch</th><th>Quantity</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">2</th><td>notebook</td><td>blue</td><td>15</td></tr>
+                <tr><th scope="row">3</th><td>notebook</td><td>green</td><td>8</td></tr>
+                <tr><th scope="row">4</th><td>notebook</td><td>blue</td><td>15</td></tr>
+              </tbody>
+            </table>
+            <output id="inventory">line 4: duplicate_key: Key duplicates record starting on line 2.</output>
+            <details>
+              <summary>Run the CLI locally</summary>
+              <pre><code id="csv-command">python3 csv_intake_check.py examples/inventory-duplicate.csv --key item --key batch</code></pre>
+            </details>
+            <div class="project-links"><a href="https://github.com/jayantkjais/csv-intake-check">Repository ↗</a><a id="csv-file" href="https://github.com/jayantkjais/csv-intake-check/blob/main/examples/inventory-duplicate.csv">Example file ↗</a></div>
+          </article>
+          <article id="static-copy-diff" aria-labelledby="diff-title">
+            <p class="name">Static Copy Diff</p>
+            <h3 id="diff-title">Did the page copy change?</h3>
+            <p>Compare two garden shop pages. Narrow the diff to the main text to leave out the cookie banner and footer.</p>
+            <fieldset>
+              <legend>Comparison</legend>
+              <label><input type="radio" name="diff" value="focus" checked><span>Main text</span></label>
+              <label><input type="radio" name="diff" value="all"><span>Whole page</span></label>
+            </fieldset>
+            <pre class="diff"><code id="delta" role="status"> Welcome to the garden
+-Explore our seasonal collection.
++Explore our spring collection.</code></pre>
+            <details>
+              <summary>Run the CLI locally</summary>
+              <pre><code id="diff-command">python3 -m static_copy_diff --include main --exclude .cookie-banner examples/before.html examples/after.html</code></pre>
+            </details>
+            <div class="project-links"><a href="https://github.com/jayantkjais/static-copy-diff">Repository ↗</a><a href="https://github.com/jayantkjais/static-copy-diff/tree/main/examples">Example files ↗</a></div>
+          </article>
+          <noscript>Interactive controls need JavaScript. The examples and repository links above are available without it.</noscript>
+        </div>
+      </div>
+    </section>
+    <section id="patches" aria-labelledby="patch-title">
+      <div class="headline"><h2 id="patch-title">Merged upstream</h2><a href="https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais">All merges ↗</a></div>
+      <a class="patch" href="https://github.com/getkin/kin-openapi/pull/1547"><strong>kin-openapi</strong><span>Preserve local path references when converting OpenAPI 2 to 3.</span><code>#1547 ↗</code></a>
+      <a class="patch" href="https://github.com/tmuxinator/tmuxinator/pull/1036"><strong>tmuxinator</strong><span>Complete Bash project names from custom configuration paths.</span><code>#1036 ↗</code></a>
+      <a class="patch" href="https://github.com/dhruvasagar/vim-table-mode/pull/254"><strong>Vim Table Mode</strong><span>Keep quoted CSV fields together when building a table.</span><code>#254 ↗</code></a>
+      <a class="patch" href="https://github.com/vim-airline/vim-airline/pull/2780"><strong>Vim Airline</strong><span>Refresh the tabline after changes in an inactive split.</span><code>#2780 ↗</code></a>
+    </section>
+  </main>
+  <footer><a href="https://github.com/jayantkjais">@jayantkjais ↗</a><a href="https://github.com/jayantkjais/jayantkjais/tree/main/docs">Site source ↗</a></footer>
+</body>
+</html>

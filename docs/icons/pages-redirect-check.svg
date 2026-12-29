@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">A route branching into two redirect destinations</title>
+  <rect x="2" y="2" width="92" height="92" rx="20" fill="#562b25"/>
+  <path d="M21 47h19c10 0 14 5 14 13s5 13 14 13h7" fill="none" stroke="#d5977f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M21 47h19c10 0 14-5 14-13s5-13 14-13h7m-8-7 8 7-8 7" fill="none" stroke="#ffddac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23" cy="47" r="5" fill="#ffddac"/>
+  <circle cx="73" cy="73" r="4" fill="#d5977f"/>
+</svg>
