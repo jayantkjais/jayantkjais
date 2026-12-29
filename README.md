@@ -1,13 +1,24 @@
-<h1><img src="assets/flight.svg" width="56" height="44" align="absmiddle" alt=""> Hi, I’m Jayant.</h1>
+<h1><a href="https://jayantkjais.github.io/"><img src="assets/flight.svg" width="52" height="42" align="absmiddle" alt="My portfolio"></a> Hi, I’m Jayant.</h1>
 
-I write Python and JavaScript tools for the last checks before a website goes live. [Try them in your browser](https://jayantkjais.github.io/)
+I build Python and JavaScript tools to catch mistakes before a site goes live.
 
-<a href="https://jayantkjais.github.io/"><picture>
-  <source media="(max-width: 550px)" srcset="assets/valley-close.svg">
-  <img src="assets/valley.svg" alt="An orange train crosses the valley. Open my portfolio to run the train and try the tools." width="100%">
-</picture></a>
+[Textwake](https://jayantkjais.github.io/#static-copy-diff) found three edits in this sample return policy. Here’s the first.
 
-## Projects
+```diff
+- within 30 days of delivery
++ within 14 days of delivery
+```
+
+<details>
+<summary>What else changed?</summary>
+
+The minimum order for free return shipping went from **over $75** to **over $99**. Refunds now take **7 business days** instead of **5**.
+
+[Compare all three edits in Textwake](https://jayantkjais.github.io/#static-copy-diff) · [Read the two HTML files](https://github.com/jayantkjais/static-copy-diff/tree/main/examples/returns)
+
+</details>
+
+## Try my tools
 
 <!-- oss-tools:start -->
 <p><a href="https://github.com/jayantkjais/pages-redirect-check"><img src="docs/icons/pages-redirect-check.svg" width="24" height="24" align="absmiddle" alt=""> <strong>Routefinch</strong></a>&nbsp; · &nbsp;Cloudflare redirects<br>Trace a URL through your Cloudflare Pages rules. <a href="https://jayantkjais.github.io/#pages-redirect-check">Test a path ↗</a></p>
@@ -16,7 +27,7 @@ I write Python and JavaScript tools for the last checks before a website goes li
 <p><a href="https://github.com/jayantkjais/contact-form-checklist"><img src="docs/icons/contact-form-checklist.svg" width="24" height="24" align="absmiddle" alt=""> <strong>Inbox Run</strong></a>&nbsp; · &nbsp;Form delivery<br>Follow a test message from a contact form to the inbox. <a href="https://jayantkjais.github.io/contact-form-checklist/">Try the checklist ↗</a></p>
 <!-- oss-tools:end -->
 
-## Merged upstream
+## Selected patches
 
 **[Vim Table Mode · #254](https://github.com/dhruvasagar/vim-table-mode/pull/254)**<br>
 Quoted CSV fields stay in one cell, even when the text contains several commas.
