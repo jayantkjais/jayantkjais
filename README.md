@@ -11,6 +11,7 @@ I build Python and JavaScript tools that catch problems before a data import or 
 <!-- oss-tools:start -->
 - [CSV Intake Check](https://github.com/jayantkjais/csv-intake-check) finds missing columns, invalid values, and duplicate records in spreadsheet exports before you import them. [Try the inventory example](https://github.com/jayantkjais/csv-intake-check#try-it-with-an-inventory-export).
 - [Pages Redirect Check](https://github.com/jayantkjais/pages-redirect-check) validates Cloudflare Pages `_redirects` files and previews which rule matches a path.
+- [Static Copy Diff](https://github.com/jayantkjais/static-copy-diff) compares visible text in two HTML snapshots and can ignore navigation and footers.
 <!-- oss-tools:end -->
 
 The tools are MIT-licensed and ship with examples you can run locally. Here are the release and test links for the two tools shown above.
