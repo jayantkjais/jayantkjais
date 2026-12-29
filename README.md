@@ -1,14 +1,12 @@
 <a href="https://jayantkjais.github.io/"><picture><source media="(max-width: 660px)" srcset="assets/desk/signature-mobile.svg"><img width="100%" alt="Jayant Jaiswal · Open my portfolio" src="assets/desk/signature.svg"></picture></a>
 
-[Can you still return an order on day 21?](https://jayantkjais.github.io/#static-copy-diff) I built Textwake to catch changes like a 30-day return window shrinking to 14.
+I build tools for people who look after websites. [Try a sample comparison](https://jayantkjais.github.io/#static-copy-diff) to see how one edit changes a customer’s return deadline.
 
 ### [Try my tools ↗](https://jayantkjais.github.io/#tools)
 
 <p align="center">
 <!-- oss-tools:start -->
 <a href="https://jayantkjais.github.io/#static-copy-diff"><picture><source media="(max-width: 660px)" srcset="assets/desk/textwake-mobile.svg"><img alt="Textwake · Compare return policies" width="49%" src="assets/desk/textwake.svg"></picture></a>
-<a href="https://jayantkjais.github.io/#pages-redirect-check"><picture><source media="(max-width: 660px)" srcset="assets/desk/routefinch-mobile.svg"><img alt="Routefinch · Test a Cloudflare redirect" width="49%" src="assets/desk/routefinch.svg"></picture></a>
-<a href="https://jayantkjais.github.io/#csv-intake-check"><picture><source media="(max-width: 660px)" srcset="assets/desk/rowdock-mobile.svg"><img alt="Rowdock · Check a CSV for duplicates" width="49%" src="assets/desk/rowdock.svg"></picture></a>
 <a href="https://jayantkjais.github.io/#contact-form-checklist"><picture><source media="(max-width: 660px)" srcset="assets/desk/inbox-run-mobile.svg"><img alt="Inbox Run · Test contact form delivery" width="49%" src="assets/desk/inbox-run.svg"></picture></a>
 <!-- oss-tools:end -->
 </p>
@@ -16,7 +14,7 @@
 ### Explore the code
 
 <p>
-<a href="https://github.com/jayantkjais/csv-intake-check/blob/main/csv_intake_check.py"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/python.svg">&#8288;&nbsp;Python</a> &nbsp; <a href="https://github.com/jayantkjais/pages-redirect-check/blob/main/src/check.js"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/javascript.svg">&#8288;&nbsp;JavaScript</a> &nbsp; <a href="https://github.com/getkin/kin-openapi/pull/1547/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/go.svg">&#8288;&nbsp;Go</a> &nbsp; <a href="https://github.com/MunifTanjim/nui.nvim/pull/423/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/lua.svg">&#8288;&nbsp;Lua</a> &nbsp; <a href="https://github.com/tmuxinator/tmuxinator/pull/1036/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/bash.svg">&#8288;&nbsp;Bash</a> &nbsp; <a href="https://github.com/dhruvasagar/vim-table-mode/pull/254/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/vim.svg">&#8288;&nbsp;Vim&nbsp;script</a>
+<a href="https://github.com/jayantkjais/static-copy-diff/blob/main/static_copy_diff/__init__.py"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/python.svg">&#8288;&nbsp;Python</a> &nbsp; <a href="https://github.com/jayantkjais/contact-form-checklist/blob/main/extension/check.js"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/javascript.svg">&#8288;&nbsp;JavaScript</a> &nbsp; <a href="https://github.com/getkin/kin-openapi/pull/1547/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/go.svg">&#8288;&nbsp;Go</a> &nbsp; <a href="https://github.com/MunifTanjim/nui.nvim/pull/423/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/lua.svg">&#8288;&nbsp;Lua</a> &nbsp; <a href="https://github.com/tmuxinator/tmuxinator/pull/1036/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/bash.svg">&#8288;&nbsp;Bash</a> &nbsp; <a href="https://github.com/dhruvasagar/vim-table-mode/pull/254/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/vim.svg">&#8288;&nbsp;Vim&nbsp;script</a>
 </p>
 
 ### Selected patches
