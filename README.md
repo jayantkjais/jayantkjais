@@ -1,50 +1,46 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/jayant-dark.svg">
-    <img width="500" src="assets/jayant-light.svg" alt="Jayant Jaiswal — tools for safer releases">
-  </picture>
+  <a href="https://jayantkjais.github.io/jayantkjais/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/jayant-dark.svg">
+      <img width="880" src="assets/jayant-light.svg" alt="Jayant Jaiswal · interactive project examples">
+    </picture>
+  </a>
 </p>
 
-<p align="center">
-  I build tools that catch broken routes, content regressions, and bad data before a release.
-</p>
+I build **Python and JavaScript tools** for website releases and data imports. I like bugs you can reproduce with four lines of CSV or a single URL.
 
 <p align="center">
-  <a href="#open-source-tools">Tools</a> · <a href="#try-an-example">Examples</a> · <a href="#merged-upstream">Upstream fixes</a> · <a href="#live-projects">Live projects</a>
+  <a href="https://jayantkjais.github.io/jayantkjais/"><strong>Try the examples</strong></a> &nbsp;·&nbsp;
+  <a href="#open-source-tools">Tools</a> &nbsp;·&nbsp;
+  <a href="#merged-upstream">Patches</a> &nbsp;·&nbsp;
+  <a href="https://github.com/jayantkjais?tab=repositories&amp;type=source">Repos</a>
 </p>
 
 ## Open-source tools
 
 <!-- oss-tools:start -->
-- [CSV Intake Check](https://github.com/jayantkjais/csv-intake-check) finds missing columns, invalid values, and duplicate records in spreadsheet exports before you import them. [Try the inventory example](https://github.com/jayantkjais/csv-intake-check#try-it-with-an-inventory-export).
-- [Pages Redirect Check](https://github.com/jayantkjais/pages-redirect-check) validates Cloudflare Pages `_redirects` files and previews which rule matches a path.
-- [Static Copy Diff](https://github.com/jayantkjais/static-copy-diff) compares visible text in two HTML snapshots and can ignore navigation and footers.
+
+| Project | Example |
+| --- | --- |
+| <img src="docs/icons/pages-redirect-check.svg" width="24" align="absmiddle" alt=""> [Pages Redirect Check](https://github.com/jayantkjais/pages-redirect-check) | Which Cloudflare Pages rule handles an old URL? [Try a path](https://jayantkjais.github.io/jayantkjais/#pages-redirect-check) |
+| <img src="docs/icons/csv-intake-check.svg" width="24" align="absmiddle" alt=""> [CSV Intake Check](https://github.com/jayantkjais/csv-intake-check) | Which two rows share the same item and batch? [Compare files](https://jayantkjais.github.io/jayantkjais/#csv-intake-check) |
+| <img src="docs/icons/static-copy-diff.svg" width="24" align="absmiddle" alt=""> [Static Copy Diff](https://github.com/jayantkjais/static-copy-diff) | Did the article change, or just the footer? [Filter a diff](https://jayantkjais.github.io/jayantkjais/#static-copy-diff) |
+| <img src="docs/icons/contact-form-checklist.svg" width="24" align="absmiddle" alt=""> [Contact Form Checklist](https://github.com/jayantkjais/contact-form-checklist) | Does a test inquiry reach the right inbox? [Run the checklist](https://jayantkjais.github.io/contact-form-checklist/) |
 <!-- oss-tools:end -->
 
-## Try an example
-
 <details>
-<summary>Trace an old Cloudflare Pages URL to its new location</summary>
+<summary><strong>Worked example</strong> · Why a CSV needs two key columns</summary>
 
-From the [Pages Redirect Check checkout](https://github.com/jayantkjais/pages-redirect-check#preview-which-redirect-matches-a-path), run:
+A store can stock the same item in two batches. Treating the item name alone as a unique key would flag both batches. Checking the item and the batch together catches the repeated record on line 4.
 
-```sh
-node bin/pages-redirect-check.js --path /old-news/2024/sports-day examples/_redirects
+```csv
+item,batch,quantity
+notebook,blue,15
+notebook,green,8
+notebook,blue,15
 ```
 
-```text
-3 rules (2 static, 1 dynamic); 0 errors, 0 warnings
-Path "/old-news/2024/sports-day": line 4, 301 redirect to "/news/2024/sports-day".
-```
-
-[View the redirect fixture](https://github.com/jayantkjais/pages-redirect-check/blob/main/examples/_redirects)
-
-</details>
-
-<details>
-<summary>Find a duplicate inventory record before an import</summary>
-
-From the [CSV Intake Check checkout](https://github.com/jayantkjais/csv-intake-check), run:
+From a [CSV Intake Check checkout](https://github.com/jayantkjais/csv-intake-check#try-it-with-an-inventory-export), run
 
 ```sh
 python3 csv_intake_check.py examples/inventory-duplicate.csv --key item --key batch
@@ -54,24 +50,21 @@ python3 csv_intake_check.py examples/inventory-duplicate.csv --key item --key ba
 line 4: duplicate_key: Key duplicates record starting on line 2.
 ```
 
-[View the sample spreadsheet export](https://github.com/jayantkjais/csv-intake-check/blob/main/examples/inventory-duplicate.csv)
+[Compare both exports](https://jayantkjais.github.io/jayantkjais/#csv-intake-check) · [Read the test cases](https://github.com/jayantkjais/csv-intake-check/tree/main/tests)
 
 </details>
 
 ## Merged upstream
 
+I also contribute fixes to OpenAPI libraries, command-line tools and editor plugins.
+
 | Project | Change |
 | --- | --- |
-| tmuxinator | Fixed Bash completion for projects stored in custom configuration paths. [PR #1036](https://github.com/tmuxinator/tmuxinator/pull/1036) |
-| Vim Airline | Refreshed the tabline when a file changed in an inactive split. [PR #2780](https://github.com/vim-airline/vim-airline/pull/2780) |
-| VimTeX | Recognized LaTeX commands with spaces before optional arguments. [PR #3342](https://github.com/lervag/vimtex/pull/3342) |
-| Cascadia | Updated select-size parsing in the CSS selector engine and incorporated maintainer feedback on the parser design. [PR #115](https://github.com/andybalholm/cascadia/pull/115) |
-| Vim Table Mode | Preserved quoted CSV fields when turning lines into a table and fixed test isolation for custom delimiters. [PR #254](https://github.com/dhruvasagar/vim-table-mode/pull/254) |
-| kin-openapi | Preserved local path references when converting OpenAPI 2 documents to OpenAPI 3. [PR #1547](https://github.com/getkin/kin-openapi/pull/1547) |
+| [kin-openapi · #1547](https://github.com/getkin/kin-openapi/pull/1547) | Preserved local path references during OpenAPI 2 to 3 conversion. |
+| [Vim Table Mode · #254](https://github.com/dhruvasagar/vim-table-mode/pull/254) | Kept quoted CSV fields together when converting rows into a table. |
+| [tmuxinator · #1036](https://github.com/tmuxinator/tmuxinator/pull/1036) | Fixed Bash completion for projects in custom configuration paths. |
+| [Cascadia · #115](https://github.com/andybalholm/cascadia/pull/115) | Corrected how the CSS selector engine parses a select element’s size. |
+| [VimTeX · #3342](https://github.com/lervag/vimtex/pull/3342) | Recognized spaces before optional arguments in LaTeX commands. |
+| [Vim Airline · #2780](https://github.com/vim-airline/vim-airline/pull/2780) | Refreshed the tabline when a file changed in an inactive split. |
 
-[Browse my public upstream merges](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [GitHub achievement: Pull Shark ×2](https://github.com/jayantkjais?achievement=pull-shark&tab=achievements)
-
-## Live projects
-
-- **Contact Form Checklist** helps you test phone, email, and WhatsApp links and confirm that a form submission reaches your inbox. [Open checklist](https://jayantkjais.github.io/contact-form-checklist/) · [Source](https://github.com/jayantkjais/contact-form-checklist)
-- **Muse Codes** is an independent guide to redeeming Meta Muse referral codes. [Open guide](https://muse.jayantjaiswal.com/)
+[All public upstream merges](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [GitHub achievements](https://github.com/jayantkjais?tab=achievements) · [Muse Codes guide](https://muse.jayantjaiswal.com/)
