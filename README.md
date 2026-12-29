@@ -1,10 +1,17 @@
-# Jayant Jaiswal
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/jayant-dark.svg">
+    <img width="500" src="assets/jayant-light.svg" alt="Jayant Jaiswal — tools for safer releases">
+  </picture>
+</p>
 
-I build Python and JavaScript tools that catch problems before a data import or website launch. I also contribute fixes to command-line tools, editor plugins, and OpenAPI libraries.
+<p align="center">
+  I build tools that catch broken routes, content regressions, and bad data before a release.
+</p>
 
-![Editorial illustration of an inspection loupe, blue pencil, and ruled paper on a workbench](assets/workbench-cover.jpg)
-
-[Try the CSV inventory example](https://github.com/jayantkjais/csv-intake-check#try-it-with-an-inventory-export) · [Preview a Cloudflare Pages redirect](https://github.com/jayantkjais/pages-redirect-check#preview-which-redirect-matches-a-path) · [Open the contact form checklist](https://jayantkjais.github.io/contact-form-checklist/)
+<p align="center">
+  <a href="#open-source-tools">Tools</a> · <a href="#try-an-example">Examples</a> · <a href="#merged-upstream">Upstream fixes</a> · <a href="#live-projects">Live projects</a>
+</p>
 
 ## Open-source tools
 
@@ -14,38 +21,12 @@ I build Python and JavaScript tools that catch problems before a data import or 
 - [Static Copy Diff](https://github.com/jayantkjais/static-copy-diff) compares visible text in two HTML snapshots and can ignore navigation and footers.
 <!-- oss-tools:end -->
 
-The tools are MIT-licensed and ship with examples you can run locally. Each project has a release and a public test history.
-
-| Project | Release | Tests |
-| --- | --- | --- |
-| CSV Intake Check | [Latest release](https://github.com/jayantkjais/csv-intake-check/releases/latest) | [GitHub Actions](https://github.com/jayantkjais/csv-intake-check/actions/workflows/tests.yml) |
-| Pages Redirect Check | [Latest release](https://github.com/jayantkjais/pages-redirect-check/releases/latest) | [GitHub Actions](https://github.com/jayantkjais/pages-redirect-check/actions/workflows/tests.yml) |
-| Static Copy Diff | [Latest release](https://github.com/jayantkjais/static-copy-diff/releases/latest) | [GitHub Actions](https://github.com/jayantkjais/static-copy-diff/actions/workflows/tests.yml) |
-
-
-## Run the examples
+## Try an example
 
 <details>
-<summary>See a CSV import fail on a duplicate record</summary>
+<summary>Trace an old Cloudflare Pages URL to its new location</summary>
 
-Run this from the CSV Intake Check checkout.
-
-```sh
-python3 csv_intake_check.py examples/inventory-duplicate.csv --key item --key batch
-```
-
-```text
-line 4: duplicate_key: Key duplicates record starting on line 2.
-```
-
-[Open the sample CSV](https://github.com/jayantkjais/csv-intake-check/blob/main/examples/inventory-duplicate.csv)
-
-</details>
-
-<details>
-<summary>See which Cloudflare Pages rule matches an old URL</summary>
-
-Run this from the Pages Redirect Check checkout.
+From the [Pages Redirect Check checkout](https://github.com/jayantkjais/pages-redirect-check#quick-start), run:
 
 ```sh
 node bin/pages-redirect-check.js --path /old-news/2024/sports-day examples/_redirects
@@ -56,14 +37,26 @@ node bin/pages-redirect-check.js --path /old-news/2024/sports-day examples/_redi
 Path "/old-news/2024/sports-day": line 4, 301 redirect to "/news/2024/sports-day".
 ```
 
-[Open the sample redirect rules](https://github.com/jayantkjais/pages-redirect-check/blob/main/examples/_redirects)
+[View the redirect fixture](https://github.com/jayantkjais/pages-redirect-check/blob/main/examples/_redirects)
 
 </details>
 
-## Live projects
+<details>
+<summary>Find a duplicate inventory record before an import</summary>
 
-- **Contact Form Checklist** walks through testing phone, email, and WhatsApp links, then confirming a test submission arrives in the right inbox. [Live checklist](https://jayantkjais.github.io/contact-form-checklist/) · [Source code](https://github.com/jayantkjais/contact-form-checklist)
-- **Muse Codes** is an independent guide to redeeming Meta Muse referral codes. [Live site](https://muse.jayantjaiswal.com/)
+From the [CSV Intake Check checkout](https://github.com/jayantkjais/csv-intake-check), run:
+
+```sh
+python3 csv_intake_check.py examples/inventory-duplicate.csv --key item --key batch
+```
+
+```text
+line 4: duplicate_key: Key duplicates record starting on line 2.
+```
+
+[View the sample spreadsheet export](https://github.com/jayantkjais/csv-intake-check/blob/main/examples/inventory-duplicate.csv)
+
+</details>
 
 ## Merged upstream
 
@@ -77,3 +70,8 @@ Path "/old-news/2024/sports-day": line 4, 301 redirect to "/news/2024/sports-day
 | kin-openapi | Preserved local path references when converting OpenAPI 2 documents to OpenAPI 3. [PR #1547](https://github.com/getkin/kin-openapi/pull/1547) |
 
 [Browse my public upstream merges](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [GitHub achievement: Pull Shark ×2](https://github.com/jayantkjais?achievement=pull-shark&tab=achievements)
+
+## Live projects
+
+- **Contact Form Checklist** helps you test phone, email, and WhatsApp links and confirm that a form submission reaches your inbox. [Open checklist](https://jayantkjais.github.io/contact-form-checklist/) · [Source](https://github.com/jayantkjais/contact-form-checklist)
+- **Muse Codes** is an independent guide to redeeming Meta Muse referral codes. [Open guide](https://muse.jayantjaiswal.com/)

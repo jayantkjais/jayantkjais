@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 132" role="img" aria-labelledby="title">
+  <title id="title">Jayant Jaiswal</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 11h74v74h-74z" stroke="#d9e0e7" stroke-width="2"/>
+    <path d="M85 33h36v29a13 13 0 0 1-26 0" stroke="#102639" stroke-width="7"/>
+    <path d="m119 77 10 10 20-22" stroke="#106f64" stroke-width="7"/>
+  </g>
+  <text x="176" y="67" fill="#102639" font-family="ui-sans-serif,system-ui,sans-serif" font-size="50" font-weight="740" letter-spacing="-2">Jayant Jaiswal</text>
+  <text x="180" y="104" fill="#3b5363" font-family="ui-monospace,monospace" font-size="17" letter-spacing="1.5">TOOLS FOR SAFER RELEASES</text>
+</svg>
