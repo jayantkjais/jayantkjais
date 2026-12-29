@@ -1,16 +1,13 @@
 <p align="center">
   <a href="https://jayantkjais.github.io/jayantkjais/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/jayant-dark.svg">
-      <img width="880" src="assets/jayant-light.svg" alt="Jayant Jaiswal · interactive project examples">
-    </picture>
+    <img width="100%" src="docs/crossing.svg" alt="Jayant Jaiswal · Open-source developer tools. Open the interactive examples.">
   </a>
 </p>
 
-I build **Python and JavaScript tools** for data imports and website releases. My favorite bug reports fit in four lines of CSV or a single URL.
+I write **Python and JavaScript** tools for website releases and data imports. My [copy checker](https://jayantkjais.github.io/jayantkjais/examples/returns.html) compares the words on two pages. In the sample, a return window drops from 30 days to 14.
 
 <p align="center">
-  <a href="https://jayantkjais.github.io/jayantkjais/"><strong>Live demos</strong></a> &nbsp;·&nbsp;
+  <a href="https://jayantkjais.github.io/jayantkjais/"><strong>Interactive demos</strong></a> &nbsp;·&nbsp;
   <a href="#open-source-tools">Tools</a> &nbsp;·&nbsp;
   <a href="#merged-upstream">Patches</a> &nbsp;·&nbsp;
   <a href="https://github.com/jayantkjais?tab=repositories&amp;type=source">Source</a>
@@ -40,7 +37,7 @@ notebook,green,8
 notebook,blue,15
 ```
 
-From a [CSV Intake Check checkout](https://github.com/jayantkjais/csv-intake-check#try-it-with-an-inventory-export), run
+From a [CSV Intake Check checkout](https://github.com/jayantkjais/csv-intake-check#quick-start), run
 
 ```sh
 python3 csv_intake_check.py examples/inventory-duplicate.csv --key item --key batch

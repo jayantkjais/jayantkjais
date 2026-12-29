@@ -13,42 +13,74 @@
   <link rel="canonical" href="https://jayantkjais.github.io/jayantkjais/">
   <link rel="icon" type="image/svg+xml" href="mark.svg">
   <link rel="preload" href="fonts/public-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="line.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
   <a class="skip" href="#tools">Skip to examples</a>
   <header>
-    <a class="brand" href="./" aria-label="Jayant Jaiswal, home"><img alt="" src="mark.svg" width="46" height="42"></a>
+    <a class="brand" href="./" aria-label="jayantkjais, home"><img alt="" src="mark.svg" width="46" height="42"><span>jayantkjais</span></a>
     <nav aria-label="Main">
       <a href="#tools">Projects</a>
       <a href="#patches">Patches</a>
       <a href="https://github.com/jayantkjais" class="gh">GitHub <span aria-hidden="true">↗</span></a>
+      <button hidden id="night" type="button" aria-label="Night mode" aria-pressed="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path class="moon" d="M20.8 14a9 9 0 0 1-11-11 9.1 9.1 0 1 0 11 11Z"/>
+          <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+        </svg>
+      </button>
     </nav>
   </header>
   <main>
     <section class="intro" aria-labelledby="byline">
-      <h1 id="byline">Jayant Jaiswal</h1>
-      <p>I build tools in Python and JavaScript. Try a redirect, check a CSV, or see what changed on a web page.</p>
+      <div class="bio">
+        <h1 id="byline">Jayant Jaiswal</h1>
+        <p>I build open-source tools for checking data imports, testing redirects and reviewing website changes.</p>
+      </div>
+      <div class="panorama" aria-hidden="true">
+        <svg class="passage" viewBox="0 0 1440 355" width="1440" height="355" focusable="false">
+          <use href="crossing.svg#range"></use>
+          <defs>
+            <clipPath id="track"><path d="M294 206H1262V250H294Z"></path></clipPath>
+          </defs>
+          <g clip-path="url(#track)"><use href="crossing.svg#express" class="express"></use></g>
+          <use href="crossing.svg#valley"></use>
+        </svg>
+      </div>
+      <button id="ride" type="button" aria-label="Run the train across the bridge" hidden>
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M4 13V6Q4 3 8 3H12Q16 3 16 6V13Z M4 8H16 M10 3V8 M7 13l-4 5M13 13l4 5M5 16h10"/>
+          <path stroke-width="2" d="M6 10.5h2m4 0h2"/>
+        </svg>
+        <span>Run train</span>
+      </button>
     </section>
     <section id="tools" aria-labelledby="tool-title">
       <div class="desk">
         <div class="index">
           <h2 id="tool-title">Projects</h2>
           <nav aria-label="Choose a tool" class="tools">
-            <a href="#pages-redirect-check" aria-current="location"><span>Pages Redirect Check<small>Test a Cloudflare redirect</small></span></a>
-            <a href="#csv-intake-check"><span>CSV Intake Check<small>Find a duplicate record</small></span></a>
-            <a href="#static-copy-diff"><span>Static Copy Diff<small>Review an HTML edit</small></span></a>
-            <a href="https://jayantkjais.github.io/contact-form-checklist/"><span>Contact Form Checklist<small>Test inbox delivery</small></span></a>
+            <a href="#pages-redirect-check" aria-current="location"><img src="icons/pages-redirect-check.svg" width="41" height="41" alt=""><span>Pages Redirect Check<small>Test a Cloudflare redirect</small></span></a>
+            <a href="#csv-intake-check"><img src="icons/csv-intake-check.svg" width="41" height="41" alt=""><span>CSV Intake Check<small>Find a duplicate record</small></span></a>
+            <a href="#static-copy-diff"><img src="icons/static-copy-diff.svg" width="41" height="41" alt=""><span>Static Copy Diff<small>Review an HTML edit</small></span></a>
+            <a href="https://jayantkjais.github.io/contact-form-checklist/"><img src="icons/contact-form-checklist.svg" width="41" height="41" alt=""><span>Contact Form Checklist<small>Test inbox delivery</small></span></a>
           </nav>
         </div>
         <div class="showcase">
           <article id="pages-redirect-check" aria-labelledby="pages-title">
-            <div class="topline"><h3 id="pages-title">Pages Redirect Check</h3><a href="https://github.com/jayantkjais/pages-redirect-check">Source ↗</a></div>
-            <p>Try a path or edit a Cloudflare Pages rule to see where the request lands.</p>
+            <div class="topline"><h3 id="pages-title"><img src="icons/pages-redirect-check.svg" width="42" height="42" alt="">Pages Redirect Check</h3><a href="https://github.com/jayantkjais/pages-redirect-check">Source ↗</a></div>
+            <p>Type a path to trace its Cloudflare Pages redirect. Save the result, then edit a rule to see which routes change.</p>
             <div class="controls">
               <label for="pathname">Request path</label>
               <div class="query"><input id="pathname" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="512" value="/old-news/2024"><button id="restore">Reset</button></div>
+            </div>
+            <div class="presets" aria-label="Example paths" role="group" hidden>
+              <button type="button" data-route="/admissions">/admissions</button>
+              <button type="button" data-route="/term-dates">/term-dates</button>
+              <button type="button" data-route="/old-news/2024">/old-news/2024</button>
             </div>
             <div class="filebar">
               <label for="rule-edit" id="file-label">_redirects</label>
@@ -63,7 +95,23 @@
             <textarea id="rule-edit" rows="5" aria-describedby="edit-note" spellcheck="false" autocorrect="off" autocapitalize="none" hidden></textarea>
             <p id="edit-note" hidden>Edits stay in this tab. Preview up to 16,000 characters and 2,100 lines. Reset restores the sample.</p>
             <div id="rule-status" role="status" hidden></div>
-            <output for="pathname rule-edit" id="route">301 redirect to /news/2024</output>
+            <div class="verdict">
+              <svg viewBox="0 0 48 36" width="44" height="33" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" class="tracks">
+                <path class="unrouted" d="M5 18H14C25 18 22 29 33 29H43"></path>
+                <path class="routed" d="M5 18H14C25 18 22 7 33 7H43"></path>
+                <circle cx="5" cy="18" r="3" class="origin"></circle>
+                <path class="to" d="M38 3L44 7 38 11"></path>
+              </svg>
+              <output for="pathname rule-edit" id="route">301 redirect to /news/2024</output>
+              <button id="keep" hidden>Save as test</button>
+            </div>
+            <section class="saved" id="case-list" aria-labelledby="case-title" hidden>
+              <h4 id="case-title">Saved tests</h4>
+              <p id="case-count" role="status"></p>
+              <ol id="cases"></ol>
+              <button id="cases-file">Download routes.json</button>
+              <small>Saved in this tab until you reload. Reset restores the example rules and keeps your tests.</small>
+            </section>
             <div class="actions">
               <details>
                 <summary>Run locally</summary>
@@ -74,14 +122,25 @@
             </div>
           </article>
           <article id="csv-intake-check" aria-labelledby="csv-title">
-            <div class="topline"><h3 id="csv-title">CSV Intake Check</h3><a href="https://github.com/jayantkjais/csv-intake-check">Source ↗</a></div>
-            <p>The same item can appear in several batches. Check the two fields together to catch a repeated pair.</p>
+            <div class="topline"><h3 id="csv-title"><img src="icons/csv-intake-check.svg" width="42" height="42" alt="">CSV Intake Check</h3><a href="https://github.com/jayantkjais/csv-intake-check">Source ↗</a></div>
+            <p>Two notebook orders can belong to different batches. Check both fields to find the order that appears twice.</p>
             <fieldset>
               <legend>Inventory export</legend>
-              <label><input type="radio" name="csv" value="duplicate" checked><span>Duplicate row</span></label>
-              <label><input type="radio" name="csv" value="corrected"><span>Corrected file</span></label>
+              <label><input type="radio" name="csv" value="duplicate" checked><span>Duplicate</span></label>
+              <label><input type="radio" name="csv" value="corrected"><span>Corrected</span></label>
+              <label hidden id="custom-tab"><input type="radio" name="csv" value="custom"><span>Paste CSV</span></label>
             </fieldset>
-            <table>
+            <section id="paste-area" hidden aria-label="Check your CSV">
+              <label for="my-csv">Paste a comma-separated table with column names</label>
+              <textarea id="my-csv" rows="5" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="none" aria-describedby="paste-hint"></textarea>
+              <p id="paste-hint">Up to 50,000 characters, 64 columns and 1,000 records. Your rows stay in this tab. Only the column names and key selection go in the schema.</p>
+              <fieldset id="keys"><legend>Which columns identify a row?</legend></fieldset>
+              <div class="csv-buttons">
+                <button id="save-schema" type="button">Download schema.json</button>
+                <button id="clear-csv" type="button">Clear</button>
+              </div>
+            </section>
+            <table id="stock">
               <thead><tr><th>Line</th><th>Item</th><th>Batch</th><th>Quantity</th></tr></thead>
               <tbody>
                 <tr><th scope="row">2</th><td>notebook</td><td>blue</td><td>15</td></tr>
@@ -97,13 +156,20 @@
             <a id="csv-file" href="https://github.com/jayantkjais/csv-intake-check/blob/main/examples/inventory-duplicate.csv">Example file</a></div>
           </article>
           <article id="static-copy-diff" aria-labelledby="diff-title">
-            <div class="topline"><h3 id="diff-title">Static Copy Diff</h3><a href="https://github.com/jayantkjais/static-copy-diff">Source ↗</a></div>
-            <p>Compare two garden shop pages. Narrow the diff to the main text to leave out the cookie banner and footer.</p>
+            <div class="topline"><h3 id="diff-title"><img src="icons/static-copy-diff.svg" width="42" height="42" alt="">Static Copy Diff</h3><a href="https://github.com/jayantkjais/static-copy-diff">Source ↗</a></div>
+            <p id="diff-intro">The store rewrote its return policy. Choose a line to check the new terms against the original wording.</p>
             <fieldset>
-              <legend>Comparison</legend>
-              <label><input type="radio" name="diff" value="focus" checked><span>Main text</span></label>
+              <legend>Compare text</legend>
+              <label><input type="radio" name="diff" value="returns" checked><span>Return policy</span></label>
+              <label><input type="radio" name="diff" value="focus"><span>Main text</span></label>
               <label><input type="radio" name="diff" value="all"><span>Whole page</span></label>
             </fieldset>
+            <section id="policy" aria-label="Three changes to the return policy">
+              <a href="examples/returns.html#change-1"><span><small>Line 3</small>Return window</span><del>30 days</del><i aria-hidden="true">→</i><ins>14 days</ins></a>
+              <a href="examples/returns.html#change-2"><span><small>Line 4</small>Free return shipping over</span><del>$75</del><i aria-hidden="true">→</i><ins>$99</ins></a>
+              <a href="examples/returns.html#change-3"><span><small>Line 6</small>Refund time</span><del>5 business days</del><i aria-hidden="true">→</i><ins>7 business days</ins></a>
+              <div class="policy-links"><a href="examples/returns.html">Open report ↗</a><a href="examples/returns.html" download="returns.html">Download HTML</a></div>
+            </section>
             <pre class="diff"><code id="delta" role="status"> Welcome to the garden
 -Explore our seasonal collection.
 +Explore our spring collection.</code></pre>

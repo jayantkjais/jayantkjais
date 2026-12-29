@@ -1,5 +1,8 @@
+import { setupScene } from './scene.js';
+import { setupTable } from './inventory.js';
 import { checkRedirects } from './redirects/check.js';
-import { checkPath, isRequestPath } from './redirects/path-check.js';
+import { createPathChecker, isRequestPath } from './redirects/path-check.js';
+import { evaluateExpectations } from './redirects/expectations.js';
 
 const get = (id) => document.getElementById(id);
 const choices = [...document.querySelectorAll('.tools a[href^="#"]')];
@@ -47,6 +50,91 @@ editor.value = sample;
 get('edit').hidden = false;
 let parsed = checkRedirects(sample);
 let previewLimit = '';
+let checkPath = null;
+let currentCase = null;
+const saved = new Map();
+const keep = get('keep');
+keep.hidden = false;
+
+function updateTests() {
+  const panel = get('case-list');
+  const list = get('cases');
+  panel.hidden = saved.size === 0;
+  if (!saved.size) {
+    list.replaceChildren();
+    return;
+  }
+  const cases = Array.from(saved.values());
+  const suite = checkPath ? evaluateExpectations(parsed.rules, cases) : null;
+  get('case-count').textContent = suite
+    ? suite.counts.pass +
+      ' passed, ' +
+      suite.counts.fail +
+      ' changed, ' +
+      suite.counts.review +
+      ' to review'
+    : 'Fix the rules to run these tests.';
+  list.replaceChildren(
+    ...cases.map((entry, index) => {
+      const item = document.createElement('li');
+      const test = document.createElement('button');
+      test.className = 'jump';
+      test.type = 'button';
+      test.textContent = entry.path;
+      test.setAttribute('aria-label', 'Preview ' + entry.path);
+      test.addEventListener('click', () => {
+        path.value = entry.path;
+        redirect();
+        path.focus();
+      });
+      const note = document.createElement('span');
+      const result = suite?.results[index];
+      const outcome = result?.outcome;
+      const expected = entry.to === null ? 'no match' : entry.status + ' ' + entry.to;
+      const actual = result?.actual;
+      const decision = actual ? actual.status + ' ' + actual.to : 'no match';
+      note.textContent =
+        outcome === 'pass'
+          ? 'Pass · ' + expected
+          : outcome === 'fail'
+            ? 'Expected ' + expected + ' · now ' + decision
+            : outcome === 'review'
+              ? 'Review line ' + result.uncertain[0] + ' · expected ' + expected
+              : 'Waiting · ' + expected;
+      note.className = outcome || 'pending';
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.className = 'remove';
+      remove.textContent = 'Remove';
+      remove.setAttribute('aria-label', 'Remove test for ' + entry.path);
+      remove.addEventListener('click', () => {
+        saved.delete(entry.path);
+        updateTests();
+        redirect();
+        const actions = list.querySelectorAll('.remove');
+        (actions[Math.min(index, actions.length - 1)] || (!keep.disabled ? keep : path)).focus();
+      });
+      item.append(test, note, remove);
+      return item;
+    })
+  );
+}
+
+keep.addEventListener('click', () => {
+  if (!currentCase || keep.disabled) return;
+  saved.set(currentCase.path, currentCase);
+  updateTests();
+  redirect();
+  path.focus();
+});
+
+get('cases-file').addEventListener('click', () => {
+  download(
+    'routes.json',
+    JSON.stringify(Array.from(saved.values()), null, 2) + '\n',
+    'application/json'
+  );
+});
 
 function showRules() {
   if (previewLimit) {
@@ -65,6 +153,7 @@ function showRules() {
   );
 }
 function inspectRules() {
+  document.querySelector('.presets').hidden = editor.value !== sample;
   // Bound both the parsing work and the number of rendered line nodes.
   previewLimit =
     editor.value.length > 16000
@@ -92,6 +181,10 @@ function inspectRules() {
   const changed = editor.value !== sample;
   saveRules.hidden = !changed;
   get('rule-file').hidden = changed;
+  const invalid = notes.some((note) => note.severity === 'error');
+  const tooLong = !previewLimit && editor.value.split('\n').some((line) => line.length > 1000);
+  checkPath = invalid || tooLong ? null : createPathChecker(parsed.rules);
+  updateTests();
   redirect();
 }
 function redirect() {
@@ -99,12 +192,32 @@ function redirect() {
   const valid = isRequestPath(value);
   const route = get('route');
   const errors = parsed.diagnostics.some((note) => note.severity === 'error');
-  const tooLong = !previewLimit && editor.value.split('\n').some((line) => line.length > 1000);
-  const preview = valid && !errors && !tooLong && checkPath(parsed.rules, value);
+  const tooLong = !errors && !checkPath;
+  const preview = valid && checkPath?.(value);
   const result = preview && preview.matches[0];
   const unknown =
     preview && preview.unmodeledLines.some((number) => !result || number < result.line);
   const issue = !valid || errors || tooLong || unknown;
+  currentCase = issue
+    ? null
+    : result
+      ? { path: value, to: result.destination, status: result.status }
+      : { path: value, to: null };
+  const recorded = saved.get(value);
+  const same =
+    currentCase &&
+    recorded &&
+    currentCase.to === recorded.to &&
+    currentCase.status === recorded.status;
+  const full = !recorded && saved.size >= 50;
+  keep.disabled = !currentCase || !!same || full;
+  keep.textContent = full
+    ? '50 tests saved'
+    : same
+      ? 'Test saved'
+      : recorded
+        ? 'Update test'
+        : 'Save as test';
   const list = get('rule-list');
   const last = list.querySelector('.matched');
   const next = !issue && result ? list.children[result.line - 1] : null;
@@ -118,6 +231,9 @@ function redirect() {
   }
   path.setAttribute('aria-invalid', String(!valid));
   route.classList.toggle('error', !!issue || !result);
+  route.closest('.verdict').classList.toggle('miss', !!issue || !result);
+  for (const preset of document.querySelectorAll('[data-route]'))
+    preset.setAttribute('aria-pressed', String(preset.dataset.route === value));
   route.textContent = !valid
     ? 'Enter a path starting with / and omit spaces, queries and fragments.'
     : previewLimit
@@ -138,6 +254,7 @@ function redirect() {
       "'" +
       value.replaceAll("'", "'\\''") +
       "' " +
+      (saved.size ? '--expect routes.json ' : '') +
       (editor.value === sample ? 'examples/_redirects' : './_redirects')
     : 'Enter a valid path first.';
   const copy = get('route-command').closest('details').querySelector('button');
@@ -163,44 +280,40 @@ editor.addEventListener('keydown', (event) => {
   }
 });
 path.addEventListener('input', redirect);
-saveRules.addEventListener('click', () => {
-  const file = new Blob([editor.value], { type: 'text/plain;charset=utf-8' });
+function download(name, content, type) {
+  const file = new Blob([content], { type: type + ';charset=utf-8' });
   const link = document.createElement('a');
   link.href = URL.createObjectURL(file);
-  link.download = '_redirects';
+  link.download = name;
   document.body.append(link);
   link.click();
   link.remove();
   setTimeout(() => URL.revokeObjectURL(link.href), 15000);
-});
+}
+saveRules.addEventListener('click', () => download('_redirects', editor.value, 'text/plain'));
 get('restore').addEventListener('click', () => {
   path.value = path.defaultValue;
   editor.value = sample;
+  document.querySelector('.presets').hidden = false;
   inspectRules();
   toggleEditor(false);
   path.focus();
 });
 
-function inventory() {
-  const duplicate = document.querySelector('[name=csv]:checked').value === 'duplicate';
-  const rows = document.querySelectorAll('tbody tr');
-  const final = rows[2].cells;
-  final[1].textContent = duplicate ? 'notebook' : 'pencil';
-  final[3].textContent = duplicate ? '15' : '30';
-  for (const index of [0, 2]) rows[index].classList.toggle('duplicate', duplicate);
-  const output = get('inventory');
-  output.classList.toggle('error', duplicate);
-  output.textContent = duplicate
-    ? 'line 4: duplicate_key: Key duplicates record starting on line 2.'
-    : 'OK: 3 data record(s) checked.';
-  const file = 'examples/inventory' + (duplicate ? '-duplicate' : '') + '.csv';
-  get('csv-file').href = 'https://github.com/jayantkjais/csv-intake-check/blob/main/' + file;
-  get('csv-command').textContent =
-    'python3 csv_intake_check.py ' + file + ' --key item --key batch';
-}
-
 function copyDiff() {
-  const full = document.querySelector('[name=diff]:checked').value === 'all';
+  const mode = document.querySelector('[name=diff]:checked').value;
+  const policy = mode === 'returns';
+  get('policy').hidden = !policy;
+  get('delta').parentElement.hidden = policy;
+  get('diff-intro').textContent = policy
+    ? 'The store rewrote its return policy. Choose a line to check the new terms against the original wording.'
+    : 'Compare two garden shop pages. Switch to the main text to skip the cookie banner and footer.';
+  if (policy) {
+    get('diff-command').textContent =
+      "python3 -m static_copy_diff --html --title 'Returns and exchanges' examples/returns/published.html examples/returns/draft.html > review.html";
+    return;
+  }
+  const full = mode === 'all';
   const rows = [
     ' Welcome to the garden',
     '-Explore our seasonal collection.',
@@ -222,8 +335,6 @@ function copyDiff() {
     'examples/before.html examples/after.html';
 }
 
-for (const input of document.querySelectorAll('[name=csv]'))
-  input.addEventListener('change', inventory);
 for (const input of document.querySelectorAll('[name=diff]'))
   input.addEventListener('change', copyDiff);
 for (const details of document.querySelectorAll('details')) {
@@ -253,6 +364,13 @@ for (const details of document.querySelectorAll('details')) {
 
 toggleEditor(false);
 inspectRules();
-inventory();
+for (const item of document.querySelectorAll('[data-route]')) {
+  item.addEventListener('click', () => {
+    path.value = item.dataset.route;
+    redirect();
+  });
+}
+setupTable(download);
 copyDiff();
+setupScene();
 select(location.hash);

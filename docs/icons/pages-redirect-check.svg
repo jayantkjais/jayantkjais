@@ -1,8 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title">
-  <title id="title">A route branching into two redirect destinations</title>
-  <rect x="2" y="2" width="92" height="92" rx="20" fill="#562b25"/>
-  <path d="M21 47h19c10 0 14 5 14 13s5 13 14 13h7" fill="none" stroke="#d5977f" stroke-width="3" stroke-linecap="round"/>
-  <path d="M21 47h19c10 0 14-5 14-13s5-13 14-13h7m-8-7 8 7-8 7" fill="none" stroke="#ffddac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="23" cy="47" r="5" fill="#ffddac"/>
-  <circle cx="73" cy="73" r="4" fill="#d5977f"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-labelledby="title">
+  <title id="title">One route switches tracks while the other stays clear</title>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      #route {animation: route 1.1s .2s ease-in-out backwards}
+      @keyframes route {from{stroke-dashoffset:80}}
+    }
+  </style>
+  <path d="M13 48h18c16 0 16 26 36 26h14" fill="none" stroke="#7e4938" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="81" cy="74" r="6" fill="#ffdeb6" stroke="#7e4938" stroke-width="3"/>
+  <path d="M12 48h17c16 0 17-26 36-26h12" fill="none" stroke="#ed6122" stroke-linecap="round" stroke-width="17"/>
+  <path id="route" d="M12 48h17c16 0 17-26 36-26h12" fill="none" stroke="#ffe9c5" stroke-dasharray="80" stroke-width="4"/>
+  <path d="M65 3 92 22 65 41Z" fill="#ed6122"/>
+  <circle cx="13" cy="48" r="9" fill="#ffdeb6" stroke="#873c25" stroke-width="4"/>
 </svg>
