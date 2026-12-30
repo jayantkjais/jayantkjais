@@ -29,4 +29,4 @@ The regression test makes a 61-second video and checks the actual text passed to
 **[Pathlift](https://jayantkjais.github.io/#pathlift)** · Try booking a ferry during a site update. I built [a checker](https://jayantkjais.github.io/pathlift/) to find missing files before a release.
 <!-- oss-tools:end -->
 
-[Search 94 merged PRs](https://jayantkjais.github.io/#log) · [Eight fixes](https://jayantkjais.github.io/#patches)
+[Eight fixes](https://jayantkjais.github.io/#patches)
