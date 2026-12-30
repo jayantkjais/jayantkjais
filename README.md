@@ -1,50 +1,32 @@
 <a href="https://jayantkjais.github.io/"><picture><source media="(max-width: 660px)" srcset="assets/desk/signature-mobile.svg"><img width="100%" alt="Jayant Jaiswal · Open my portfolio" src="assets/desk/signature.svg"></picture></a>
 
-I contribute to command-line tools, editor plugins and API libraries. [See eight fixes in action](https://jayantkjais.github.io/#patches).
+I fix bugs in open-source software. Here are a few you can try in your browser.
+
+### A bug that lasts two frames
+
+At 59.96 seconds, Video Sense showed **0:60.0**. Step back one frame and the clock looks fine.
+
+<a href="https://jayantkjais.github.io/#video"><picture><source media="(max-width: 660px)" srcset="assets/desk/frames-mobile.svg"><img width="100%" alt="Step through frames around 1797 in the Video Sense demo" src="assets/desk/frames.svg"></picture></a>
+
+[**Step through ↗**](https://jayantkjais.github.io/#video) · [View fix](https://github.com/clean09/video-sense/pull/78)
+
+<details>
+<summary>Why did it say 60 seconds?</summary>
+
+The preview split the time into minutes and seconds, then rounded the seconds. That turned 59.96 into 60.0 with the minute still at zero. I switched the preview to the same formatter as the report. It rounds first, so the label becomes `1:00.0`.
+
+The regression test makes a 61-second video and checks the actual text passed to OpenCV.
+
+</details>
+
+### Try another example
+
+**[Daybook Planner](https://jayantkjais.github.io/#tonight)** · Move the clock past 9 pm. Where should a reminder for “tonight” go once the evening slot has ended?
+
+**[Oh My Zsh](https://jayantkjais.github.io/#oh-my-zsh)** · See how `"one file"` became two arguments when a shell option changed.
 
 <!-- oss-tools:start -->
+**[Pathlift](https://jayantkjais.github.io/#pathlift)** · Try booking a ferry during a site update. I built [a checker](https://jayantkjais.github.io/pathlift/) to find missing files before a release.
 <!-- oss-tools:end -->
 
-### Explore the code
-
-<p>
-<a href="https://github.com/jayantkjais/jayantkjais.github.io/blob/main/docs/patches.js"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/javascript.svg">&#8288;&nbsp;JavaScript</a> &nbsp; <a href="https://github.com/getkin/kin-openapi/pull/1547/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/go.svg">&#8288;&nbsp;Go</a> &nbsp; <a href="https://github.com/MunifTanjim/nui.nvim/pull/423/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/lua.svg">&#8288;&nbsp;Lua</a> &nbsp; <a href="https://github.com/tmuxinator/tmuxinator/pull/1036/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/bash.svg">&#8288;&nbsp;Bash</a> &nbsp; <a href="https://github.com/dhruvasagar/vim-table-mode/pull/254/files"><img height="23" width="23" align="absmiddle" alt="" src="assets/languages/vim.svg">&#8288;&nbsp;Vim&nbsp;script</a>
-</p>
-
-### Selected patches
-
-[90 merged PRs in 89 projects](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Ajayantkjais+-user%3Ajayantkjais) · [See&nbsp;examples&nbsp;↗](https://jayantkjais.github.io/#patches)
-
-<details>
-<summary><strong>Vim Table Mode</strong> · How many cells are in <code>"York, PA, USA",24</code>?</summary>
-
-Two. I ran the same line through Vim 9.1 before and after the fix. The old command split the city after York.
-
-```diff
--| "York | PA, USA" | 24 |
-+| "York, PA, USA" | 24 |
-```
-
-[Replay three examples](https://jayantkjais.github.io/#vim-table-mode) · [Read PR #254](https://github.com/dhruvasagar/vim-table-mode/pull/254)
-
-</details>
-
-<details>
-<summary><strong>Oh My Zsh</strong> · When does one filename become two?</summary>
-
-With `SH_WORD_SPLIT` on, the Arch Linux plugin could turn `"one file"` into two arguments. Quoting `"$@"` keeps each filename intact. Zsh already did this with its default settings.
-
-[Compare the arguments](https://jayantkjais.github.io/#oh-my-zsh) · [Read PR #14398](https://github.com/ohmyzsh/ohmyzsh/pull/14398)
-
-</details>
-
-<details>
-<summary><strong>kin-openapi</strong> · Why did an API upgrade leave an empty route?</summary>
-
-The old path pointed to another path in the same file. Converting the document from Swagger 2 to OpenAPI 3 dropped the reference. Keeping it lets the resolver find the original GET operation.
-
-[Follow the reference](https://jayantkjais.github.io/#kin-openapi) · [Read PR #1547](https://github.com/getkin/kin-openapi/pull/1547)
-
-</details>
-
-[Source](https://github.com/jayantkjais?tab=repositories&type=source) · [Achievements](https://github.com/jayantkjais?tab=achievements) · [Credits](assets/README.md)
+[Search 94 merged PRs](https://jayantkjais.github.io/#log) · [Eight fixes](https://jayantkjais.github.io/#patches)

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 126" width="336" height="126" role="img" aria-labelledby="title">
+  <title id="title">Video Sense, 29.97 frames per second. Frames 1797 and 1798 both showed 0:60.0.</title>
+  <defs>
+    <pattern id="holes" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect x="4" y="4" width="8" height="8" rx="1" fill="#676965"/>
+    </pattern>
+    <g id="swift">
+      <path fill="#ed4b23" d="M1 4 25 13 48 1 37 16 60 13 48 21 43 29 26 37 6 52 15 32 2 41 12 22Z"/>
+      <path fill="#a42d13" d="M1 4 25 13 37 16 12 22Z"/>
+      <path fill="#ff9058" d="M12 22 37 16 15 32 2 41Z"/>
+      <path fill="#c33517" d="M15 32 37 16 26 37 6 52Z"/>
+      <path fill="#fff8f3" d="M42 19 48 18 44 21Z"/>
+    </g>
+  </defs>
+  <style>
+    text { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; font-weight: 600 }
+    .stamp { font-size: 15px; fill: #48505e }
+    .error { fill: #b33813 }
+    .f { font-size: 11px; fill: #354249 }
+    @media (prefers-color-scheme:dark) {
+      .stamp { fill:#c9d1d9 }
+      .error { fill:#ffa37e }
+    }
+  </style>
+  <rect width="336" height="103" rx="6" fill="#202124"/>
+  <rect width="336" height="16" fill="url(#holes)"/>
+  <rect transform="translate(0 87)" width="336" height="16" fill="url(#holes)"/>
+  <g transform="translate(0 0)">
+    <rect x="4" y="16" width="76" height="71" rx="3" fill="#bdd2d6"/>
+    <g transform="translate(39 52.5) rotate(-18) scale(0.7)">
+      <use href="#swift" x="-30" y="-26"/>
+    </g>
+    <text class="f" x="10" y="81">1796</text>
+    <text text-anchor="middle" class="stamp " x="42" y="120">0:59.9</text>
+  </g>
+  <g transform="translate(84 0)">
+    <rect x="4" y="16" width="76" height="71" rx="3" fill="#fff0cf"/>
+    <g transform="translate(42 44.5) rotate(-10) scale(0.7)">
+      <use href="#swift" x="-30" y="-26"/>
+    </g>
+    <text class="f" x="10" y="81">1797</text>
+    <text text-anchor="middle" class="stamp error" x="42" y="120">0:60.0</text>
+  </g>
+  <g transform="translate(168 0)">
+    <rect x="4" y="16" width="76" height="71" rx="3" fill="#fff0cf"/>
+    <g transform="translate(45 41.5) rotate(1) scale(0.7)">
+      <use href="#swift" x="-30" y="-26"/>
+    </g>
+    <text class="f" x="10" y="81">1798</text>
+    <text text-anchor="middle" class="stamp error" x="42" y="120">0:60.0</text>
+  </g>
+  <g transform="translate(252 0)">
+    <rect x="4" y="16" width="76" height="71" rx="3" fill="#bdd2d6"/>
+    <g transform="translate(48 56.5) rotate(19) scale(0.7)">
+      <use href="#swift" x="-30" y="-26"/>
+    </g>
+    <text class="f" x="10" y="81">1799</text>
+    <text text-anchor="middle" class="stamp " x="42" y="120">1:00.0</text>
+  </g>
+</svg>
