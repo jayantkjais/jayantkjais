@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 832 100" width="832" height="100" role="img" aria-labelledby="title">
+  <title id="title">Pathlift. Test a site update with a tab still open.</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1c2229 }
+    .name { font-size: 24px; font-weight: 700; letter-spacing: -.85px }
+    .tag { font-size: 18px; fill: #444f5d; letter-spacing: -.3px }
+    .rule { stroke: #d2d9df }
+    .line, .black { stroke: #252e37; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; fill: none }
+    .head { fill: #191e25 }
+    .ink { stroke: #193632 }
+    @media (prefers-color-scheme:dark) {
+      text, .head { fill:#f0f5fa } .ink { stroke:#f7efd8 }
+      .tag { fill:#c0c9d3 } .rule { stroke:#3b434f } .line { stroke:#c9d2dc }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .ferry { animation: sail 2.2s .92s ease-out } @keyframes sail { 0% { transform: translate(-13px, 0) } 50% { transform: translate(-4px, -3px) } }
+    }
+  </style>
+  <path class="rule" d="M0 1H832"/>
+  <g transform="translate(5 27) scale(0.7188)" fill="none">
+    <path fill="#3267ec" d="M2 21q0-5 5-5h42v41q0 5-5 5H7q-5 0-5-5z"/>
+      <path fill="#79b8ff" d="M13 33h12l24-17H7q-5 0-5 5v11l11 12z"/>
+      <path fill="#122b50" d="M2 32V21l23 12 24-17v10L24 48z"/>
+      <path fill="#d4fc68" d="M35 3h27v27l-9-9-29 30L2 30V16l22 21 22-23z"/>
+  </g>
+  <text class="name" x="74" y="43">Pathlift</text>
+  <text class="tag" x="74" y="71">Test a site update with a tab still open.</text>
+  <g transform="translate(560 10)">
+  <path d="M5 56q6-5 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0M21 66q6-4 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0 12 0" fill="none" stroke="#568ed6" stroke-width="2.3" stroke-linecap="round"/>
+    <g class="ferry" stroke="#152c4e" stroke-width="2" stroke-linejoin="round">
+      <path fill="#6b92d8" d="M42 18h10v14H42z"/>
+      <path d="M49 15H39" stroke="#63a3ff" stroke-width="2.5"/>
+      <path d="M37 26h53l13 15H30z" fill="#f4faff"/>
+      <path d="M42 33h9m6 0h9m6 0h9" stroke-width="4"/>
+      <path d="M18 40h95l-13 13H29Z" fill="#bde953"/>
+      <path d="M61 47h26" stroke-linecap="round"/>
+    </g>
+    <path class="line" d="M122 32h17" stroke-dasharray="2 5"/>
+    <path d="M143 11v40" class="line"/>
+    <path d="M144 12h22l-6 7 6 7h-22Z" fill="#3267ec"/>
+  </g>
+  <path class="line" d="M797 59l16-16m-15 0h15v15"/>
+</svg>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 832 89" width="832" height="89" role="img" aria-labelledby="title">
-  <title id="title">Jayant Jaiswal. Open the interactive portfolio.</title>
+  <title id="title">Jayant Jaiswal. Try the five tools.</title>
   <style>
     text { font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#181b21 }
     .name { font-size:51px; font-weight:700; letter-spacing:-2.7px }
@@ -33,7 +33,7 @@
     </g>
   </g>
   <text class="name" x="88" y="61">Jayant Jaiswal<tspan fill="#ef5625">.</tspan></text>
-  <rect class="border" x="645" y="21" width="185" height="46" rx="23" fill="none"/>
-  <text class="visit" x="668" y="50">Open portfolio</text>
+  <text class="visit" x="773" y="51" text-anchor="end">Try all five</text>
+  <path class="border" d="M682 64h126"/>
   <path class="arr" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M794 50l11-11m-10 0h10v10"/>
 </svg>

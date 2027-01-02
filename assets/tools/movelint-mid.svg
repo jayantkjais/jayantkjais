@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 542 102" width="542" height="102" role="img" aria-labelledby="title">
+  <title id="title">MoveLint. See which reviews and tests a file move could skip.</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1c2229 }
+    .name { font-size: 22px; font-weight: 700; letter-spacing: -.85px }
+    .tag { font-size: 18.2px; fill: #444f5d; letter-spacing: -.3px }
+    .rule { stroke: #d2d9df }
+    .line, .black { stroke: #252e37; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; fill: none }
+    .head { fill: #191e25 }
+    .ink { stroke: #193632 }
+    @media (prefers-color-scheme:dark) {
+      text, .head { fill:#f0f5fa } .ink { stroke:#f7efd8 }
+      .tag { fill:#c0c9d3 } .rule { stroke:#3b434f } .line { stroke:#c9d2dc }
+    }
+  </style>
+  <path class="rule" d="M0 1H542"/>
+  <g transform="translate(1 9) scale(0.5000)" fill="none">
+    <path class="ink" d="M8 52V13l28 24 25-25m-19 0h19v19" fill="none" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M47 42h20v20H47z" fill="#edaa21" stroke="#1b3532" stroke-width="4"/>
+    <circle cx="8" cy="53" r="7" fill="#f5b629" stroke="#1b3532" stroke-width="3"/>
+  </g>
+  <text class="name" x="52" y="36">MoveLint</text>
+  <text class="tag" x="52" y="62">See which tests and reviews</text>
+  <text class="tag" x="52" y="84">a file move could skip.</text>
+  <g transform="translate(341 18) scale(.82)">
+
+  <path d="M43 45C66 45 58 16 88 16s25 29 46 29" class="line" stroke-dasharray="2 5"/>
+    <path fill="#e5ae39" stroke="#2c4339" stroke-linejoin="round" stroke-width="2" d="M9 66V29h18l6 7h23v30zM119 66V29h18l6 7h23v30z"/>
+    <g class="paper" fill="#fffdf0" stroke="#244033" stroke-linejoin="round" stroke-width="2">
+      <path d="M129 21h18l9 9v28h-27z"/><path d="M147 21v9h9m-21 9h15m-15 6h11"/>
+    </g>
+    <path fill="#ffd471" stroke="#2c4339" stroke-linejoin="round" stroke-width="2" d="M9 66l5-22h47l-5 22Zm110 0 5-22h47l-5 22Z"/>
+  </g>
+  <path class="line" d="M513 35l13-13m-12 0h12v12"/>
+</svg>

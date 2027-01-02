@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 102" width="310" height="102" role="img" aria-labelledby="title">
+  <title id="title">Tabspool. Save the tabs you lost as browser bookmarks.</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1c2229 }
+    .name { font-size: 22px; font-weight: 700; letter-spacing: -.85px }
+    .tag { font-size: 18.2px; fill: #444f5d; letter-spacing: -.3px }
+    .rule { stroke: #d2d9df }
+    .line, .black { stroke: #252e37; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; fill: none }
+    .head { fill: #191e25 }
+    .ink { stroke: #193632 }
+    @media (prefers-color-scheme:dark) {
+      text, .head { fill:#f0f5fa } .ink { stroke:#f7efd8 }
+      .tag { fill:#c0c9d3 } .rule { stroke:#3b434f } .line { stroke:#c9d2dc }
+    }
+  </style>
+  <path class="rule" d="M0 1H310"/>
+  <g transform="translate(1 9) scale(0.5625)" fill="none">
+    <rect width="64" height="64" rx="14" fill="#204ced"/>
+      <path fill="#fff" d="M12 8h40a5 5 0 0 1 0 10H12a5 5 0 0 1 0-10Zm4 14h30L16 31Zm32 3v9L16 44v-9Zm0 13v8H23ZM12 49h29a4 4 0 0 0 3-1l6-6a5 5 0 0 1 7 7l-7 7a9 9 0 0 1-6 2H12a4.5 4.5 0 0 1 0-9Z"/>
+  </g>
+  <text class="name" x="45" y="36">Tabspool</text>
+  <text class="tag" x="45" y="62">Save the tabs you lost</text>
+  <text class="tag" x="45" y="84">as browser bookmarks.</text>
+  <path class="line" d="M286 35l13-13m-12 0h12v12"/>
+</svg>

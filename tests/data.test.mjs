@@ -12,6 +12,8 @@ test('bookmarks keep query strings and fragments on the portfolio origin', async
     ['?view=compact', '#vim-table-mode'],
     ['?from=https://example.com', '#//example.com'],
     ['', '#patches'],
+    ['?from=profile', '#tabspool'],
+    ['', '#movelint'],
   ]) {
     const targets = [];
     const location = { search, hash, replace: (url) => targets.push(url) };
@@ -20,7 +22,7 @@ test('bookmarks keep query strings and fragments on the portfolio origin', async
   }
 });
 
-test('the fallback page links to the patch list without JavaScript', async () => {
+test('the fallback page offers a tool example without JavaScript', async () => {
   const html = await readFile(new URL('../docs/index.html', import.meta.url), 'utf8');
-  assert.ok(html.includes('href="https://jayantkjais.github.io/#patches"'));
+  assert.ok(html.includes('href="https://jayantkjais.github.io/#frameassay"'));
 });

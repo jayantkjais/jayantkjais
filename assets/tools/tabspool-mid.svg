@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 542 102" width="542" height="102" role="img" aria-labelledby="title">
+  <title id="title">Tabspool. Save the tabs you lost as browser bookmarks.</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1c2229 }
+    .name { font-size: 22px; font-weight: 700; letter-spacing: -.85px }
+    .tag { font-size: 18.2px; fill: #444f5d; letter-spacing: -.3px }
+    .rule { stroke: #d2d9df }
+    .line, .black { stroke: #252e37; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; fill: none }
+    .head { fill: #191e25 }
+    .ink { stroke: #193632 }
+    @media (prefers-color-scheme:dark) {
+      text, .head { fill:#f0f5fa } .ink { stroke:#f7efd8 }
+      .tag { fill:#c0c9d3 } .rule { stroke:#3b434f } .line { stroke:#c9d2dc }
+    }
+  </style>
+  <path class="rule" d="M0 1H542"/>
+  <g transform="translate(1 9) scale(0.5625)" fill="none">
+    <rect width="64" height="64" rx="14" fill="#204ced"/>
+      <path fill="#fff" d="M12 8h40a5 5 0 0 1 0 10H12a5 5 0 0 1 0-10Zm4 14h30L16 31Zm32 3v9L16 44v-9Zm0 13v8H23ZM12 49h29a4 4 0 0 0 3-1l6-6a5 5 0 0 1 7 7l-7 7a9 9 0 0 1-6 2H12a4.5 4.5 0 0 1 0-9Z"/>
+  </g>
+  <text class="name" x="52" y="36">Tabspool</text>
+  <text class="tag" x="52" y="62">Save the tabs you lost</text>
+  <text class="tag" x="52" y="84">as browser bookmarks.</text>
+  <g transform="translate(341 18) scale(.82)">
+
+  <rect x="16" y="11" width="124" height="59" rx="6" fill="#ecf1ff" stroke="#2541af" stroke-width="2"/>
+    <path fill="#acbcf5" d="M17 17q0-5 5-5h112q5 0 5 5v13H17z"/>
+    <path fill="#ecf1ff" d="M37 31v-9q0-5 5-5h28l6 14Z"/>
+    <path d="M25 21h.5m6 0h.5" stroke="#2348c7" stroke-width="4" stroke-linecap="round"/>
+    <g fill="none" stroke-linecap="round" stroke-width="4">
+      <path d="M45 22h18M30 43h2m-2 12h2m51-34h17m9 0h16" stroke="#1f4ce0"/>
+      <path d="M42 43h46M42 55h62" stroke="#8098ec"/>
+    </g>
+    <g class="bookmark">
+      <path d="M126 23q0-5 5-5h23q5 0 5 5v43l-16.5-11L126 66Z" fill="#214deb" stroke="#cddaff" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="m135 35 6 6 10-12" stroke="#fff" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <path class="line" d="M513 35l13-13m-12 0h12v12"/>
+</svg>

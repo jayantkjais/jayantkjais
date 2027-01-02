@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 542 102" width="542" height="102" role="img" aria-labelledby="title">
+  <title id="title">FrameAssay. Check photos and video frames for signs of AI.</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1c2229 }
+    .name { font-size: 22px; font-weight: 700; letter-spacing: -.85px }
+    .tag { font-size: 18.2px; fill: #444f5d; letter-spacing: -.3px }
+    .rule { stroke: #d2d9df }
+    .line, .black { stroke: #252e37; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; fill: none }
+    .head { fill: #191e25 }
+    .ink { stroke: #193632 }
+    @media (prefers-color-scheme:dark) {
+      text, .head { fill:#f0f5fa } .ink { stroke:#f7efd8 }
+      .tag { fill:#c0c9d3 } .rule { stroke:#3b434f } .line { stroke:#c9d2dc }
+    }
+  </style>
+  <path class="rule" d="M0 1H542"/>
+  <g transform="translate(1 9) scale(0.7500)" class="head">
+    <g>
+        <path transform="rotate(0 24 24)" d="M19.7 15.6h21.95A22 22 0 0 0 27.4 2.26Z"/>
+        <path transform="rotate(60 24 24)" d="M19.7 15.6h21.95A22 22 0 0 0 27.4 2.26Z"/>
+        <path transform="rotate(120 24 24)" d="M19.7 15.6h21.95A22 22 0 0 0 27.4 2.26Z"/>
+        <path transform="rotate(180 24 24)" d="M19.7 15.6h21.95A22 22 0 0 0 27.4 2.26Z"/>
+        <path transform="rotate(240 24 24)" d="M19.7 15.6h21.95A22 22 0 0 0 27.4 2.26Z"/>
+        <path transform="rotate(300 24 24)" d="M19.7 15.6h21.95A22 22 0 0 0 27.4 2.26Z"/>
+      </g>
+      <circle cx="24" cy="24" r="5.7" fill="#ed9b05"/>
+  </g>
+  <text class="name" x="52" y="36">FrameAssay</text>
+  <text class="tag" x="52" y="62">Check photos and videos</text>
+  <text class="tag" x="52" y="84">for signs of AI.</text>
+  <g transform="translate(341 18) scale(.82)">
+
+  <defs>
+      <clipPath id="scene"><rect x="18" y="8" width="140" height="64" rx="7"/></clipPath>
+      <pattern id="pixels" width="12" height="12" patternUnits="userSpaceOnUse">
+        <rect width="12" height="12" fill="#191e27"/><path d="M0 12V0h12" stroke="#677280" fill="none" stroke-width=".8"/>
+      </pattern>
+    </defs>
+    <g clip-path="url(#scene)">
+      <rect x="18" y="8" width="140" height="64" fill="#ffdd93"/>
+      <circle cx="53" cy="32" r="12" fill="#fff9df"/>
+      <path fill="#da8637" d="M18 63 31 40l17 14 27-27 22 27 40-18 21 28v13H18Z"/>
+      <path fill="#303541" d="m18 52 23-9 24 19 19-10 28 16v8H18Z"/>
+      <g class="wipe">
+        <rect x="83" y="5" width="120" height="72" fill="url(#pixels)"/>
+        <path d="M95 36h12v12H95zm24-12h12v12h-12zm-12 24h12v12h-12zm24-12h12v12h-12z" fill="#efa641"/>
+        <path d="M95 60h12v12H95zm36-12h12v12h-12z" fill="#fee19a"/>
+        <path d="M83 7v68" stroke="#fff" stroke-width="2"/>
+        <circle cx="83" cy="40" r="10" fill="#fff"/>
+        <path d="m81 37-3 3 3 3m4-6 3 3-3 3" class="black"/>
+      </g>
+    </g>
+    <rect x="18" y="8" width="140" height="64" rx="7" class="line" opacity=".55"/>
+  </g>
+  <path class="line" d="M513 35l13-13m-12 0h12v12"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 102" width="310" height="102" role="img" aria-labelledby="title">
+  <title id="title">MoveLint. See which reviews and tests a file move could skip.</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1c2229 }
+    .name { font-size: 22px; font-weight: 700; letter-spacing: -.85px }
+    .tag { font-size: 18.2px; fill: #444f5d; letter-spacing: -.3px }
+    .rule { stroke: #d2d9df }
+    .line, .black { stroke: #252e37; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; fill: none }
+    .head { fill: #191e25 }
+    .ink { stroke: #193632 }
+    @media (prefers-color-scheme:dark) {
+      text, .head { fill:#f0f5fa } .ink { stroke:#f7efd8 }
+      .tag { fill:#c0c9d3 } .rule { stroke:#3b434f } .line { stroke:#c9d2dc }
+    }
+  </style>
+  <path class="rule" d="M0 1H310"/>
+  <g transform="translate(1 9) scale(0.5000)" fill="none">
+    <path class="ink" d="M8 52V13l28 24 25-25m-19 0h19v19" fill="none" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M47 42h20v20H47z" fill="#edaa21" stroke="#1b3532" stroke-width="4"/>
+    <circle cx="8" cy="53" r="7" fill="#f5b629" stroke="#1b3532" stroke-width="3"/>
+  </g>
+  <text class="name" x="45" y="36">MoveLint</text>
+  <text class="tag" x="45" y="62">See which tests and reviews</text>
+  <text class="tag" x="45" y="84">a file move could skip.</text>
+  <path class="line" d="M286 35l13-13m-12 0h12v12"/>
+</svg>
