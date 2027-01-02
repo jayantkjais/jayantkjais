@@ -5,7 +5,7 @@ import { test } from 'node:test';
 const read = path => readFile(new URL('../' + path, import.meta.url), 'utf8');
 const md = await read('README.md');
 const base = 'https://jayantkjais.github.io/';
-const tools = ['frameassay', 'keepsake-check', 'tabspool', 'pathlift', 'movelint'];
+const tools = ['frameassay', 'rollpair', 'tabspool', 'pathlift', 'movelint'];
 
 test('one link for the home page and one for each sample in site order', () => {
   const links = [...md.matchAll(/<a href="([^"]+)"><picture>/g)].map(m => m[1]);

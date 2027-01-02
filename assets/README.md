@@ -4,7 +4,7 @@ The header opens [Jayant’s portfolio](https://jayantkjais.github.io/). Each pr
 
 The diagrams illustrate the actions visitors can try in the examples. The image comparison slides over a pixel grid, a clip moves toward a backup drive, a tab becomes a bookmark, a ferry crosses the page and a file changes folders. The desktop drawings use short CSS animations with a reduced-motion rule. The medium and phone drawings stay still. All three versions have transparent backgrounds and colors for light and dark themes.
 
-Each link uses a regular anchor with a descriptive text alternative. GitHub renders the pictures without running scripts or contacting an external image service. The illustrations use the original marks of [FrameAssay](https://github.com/jayantkjais/frameassay), [Keepsake Check](https://github.com/jayantkjais/keepsake-check), [Tabspool](https://github.com/jayantkjais/tabspool), [Pathlift](https://github.com/jayantkjais/pathlift) and [MoveLint](https://github.com/jayantkjais/movelint).
+Each link uses a regular anchor with a descriptive text alternative. GitHub renders the pictures without running scripts or contacting an external image service. The illustrations use the original marks of [FrameAssay](https://github.com/jayantkjais/frameassay), [Rollpair](https://github.com/jayantkjais/rollpair), [Tabspool](https://github.com/jayantkjais/tabspool), [Pathlift](https://github.com/jayantkjais/pathlift) and [MoveLint](https://github.com/jayantkjais/movelint).
 
 Run `node --test tests/*.test.mjs` from the repository root to check the links, images and old portfolio address.
 
